@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>R.W Web Studio · Thanks for letting us know</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#000;color:#fff;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;padding:24px}
+  .card{max-width:520px;width:100%;background:#0b1220;border:1px solid #1e2a44;border-radius:22px;padding:34px}
+  .logo{font-weight:800;font-size:1.4rem;letter-spacing:.02em}.logo span{color:#3b82f6}
+  .logo small{display:block;font-size:.65rem;letter-spacing:.35em;color:#8fa0bb;font-weight:600;margin-top:2px}
+  h1{font-size:1.5rem;margin:26px 0 8px}
+  p{color:#a9b6cc;line-height:1.55;margin:0 0 22px}
+  .opts{display:grid;gap:10px}
+  button{font:inherit;text-align:left;background:#111b2e;color:#e6edf7;border:1px solid #23314f;border-radius:14px;padding:14px 16px;cursor:pointer;transition:.15s}
+  button:hover{border-color:#3b82f6;background:#132241}
+  textarea{font:inherit;width:100%;margin-top:4px;background:#111b2e;color:#e6edf7;border:1px solid #23314f;border-radius:14px;padding:12px 14px;min-height:90px;display:none}
+  .send{display:none;margin-top:12px;background:#3b82f6;border-color:#3b82f6;text-align:center;font-weight:700}
+  .done{display:none;text-align:center}
+  .done h1{margin-top:10px}
+  .fine{font-size:.8rem;color:#66748c;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">R<span>.</span>W<small>WEB STUDIO</small></div>
+
+  <div id="ask">
+    <h1>Got it. You won't hear from us again.</h1>
+    <p>If you have 5 seconds, could you tell us why? It's optional, and it helps us do better for the next business.</p>
+    <div class="opts">
+      <button data-r="Happy with our current website">We're happy with our current website</button>
+      <button data-r="Price is too high">The price is too high</button>
+      <button data-r="Not the right time">Not the right time</button>
+      <button data-r="Didn't like the design">The design isn't for us</button>
+      <button data-r="Prefer a local company">We prefer working with a local company</button>
+      <button data-r="Other" id="other">Something else…</button>
+      <textarea id="note" placeholder="Tell us a little more (optional)"></textarea>
+      <button class="send" id="send">Send feedback</button>
+    </div>
+    <p class="fine">Sending opens your email app with the reason filled in. Just press send.</p>
+  </div>
+
+  <div class="done" id="done">
+    <h1>Thank you 🙏</h1>
+    <p>We appreciate it, and we wish your business all the best.</p>
+  </div>
+</div>
+<script>
+  const biz = new URLSearchParams(location.search).get('b') || 'unknown';
+  const to = 'risingxworld@gmail.com';
+  function send(reason, note){
+    const subject = 'No thanks: ' + biz + ' (' + reason + ')';
+    const body = 'Reason: ' + reason + (note ? '\n\nMore: ' + note : '') + '\n\nPlease remove us from your list.';
+    location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    document.getElementById('ask').style.display = 'none';
+    document.getElementById('done').style.display = 'block';
+  }
+  document.querySelectorAll('button[data-r]').forEach(b => b.addEventListener('click', () => {
+    if (b.id === 'other') {
+      document.getElementById('note').style.display = 'block';
+      document.getElementById('send').style.display = 'block';
+      document.getElementById('note').focus();
+    } else send(b.dataset.r, '');
+  }));
+  document.getElementById('send').addEventListener('click', () => send('Other', document.getElementById('note').value.trim()));
+</script>
+</body>
+</html>
