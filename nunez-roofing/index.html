@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nunez Roofing · Website concept by R.W Web Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --char:#17191d; --char2:#24272d; --slate:#3a3f48; --red:#d62b2b; --red2:#fde8e8;
+    --ink:#1c1f24; --muted:#5d636d; --line:#e4e6ea; --sand:#f5f3ef; --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  h1,h2,h3,.logo{font-family:Oswald,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+
+  .concept{background:#000;color:#cfd3da;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:var(--red)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(23,25,29,.97);color:#fff;border-bottom:3px solid var(--red)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1.35rem}
+  .logo small{display:block;font-family:Inter,sans-serif;font-weight:600;font-size:.66rem;letter-spacing:.2em;color:#aab0ba}
+  nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.92rem;color:#c9ced6}
+  nav a{text-decoration:none}nav a:hover{color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:8px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:Inter,sans-serif}
+  .btn-red{background:var(--red);color:#fff;box-shadow:0 8px 20px -8px rgba(214,43,43,.7)}
+  .btn-red:hover{filter:brightness(1.08)}
+  .btn-line{border:2px solid rgba(255,255,255,.45);color:#fff}
+  @media(max-width:880px){nav ul{display:none}.nav .btn span{display:none}}
+
+  .hero{background:linear-gradient(180deg,var(--char) 0%,var(--char2) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding-top:70px;padding-bottom:40px}
+  .tag{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:4px}
+  h1{font-size:clamp(2.5rem,6vw,4.4rem);line-height:1;margin:18px 0}
+  h1 em{font-style:normal;color:var(--red)}
+  .lead{font-size:1.12rem;color:#c3c8d0;max-width:33rem;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .roofart{width:100%;max-width:460px;justify-self:center}
+  .ridge{display:block;width:100%;height:60px}
+  @media(max-width:880px){.hero .wrap{grid-template-columns:1fr;padding-top:48px}.roofart{max-width:340px}}
+
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:26px 20px}
+  .strip div{background:var(--sand);border-left:4px solid var(--red);border-radius:8px;padding:16px;font-weight:700;font-size:.93rem}
+  @media(max-width:880px){.strip{grid-template-columns:1fr 1fr}}
+
+  section{padding:78px 0}
+  .eyebrow{color:var(--red);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.08;margin:8px 0 14px;color:var(--char)}
+  .intro{color:var(--muted);max-width:40rem;font-size:1.06rem}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:#fff;transition:.2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 36px -18px rgba(23,25,29,.35)}
+  .ico{width:54px;height:54px;border-radius:10px;background:var(--red2);display:grid;place-items:center;margin-bottom:14px}
+  .card h3{margin:0 0 8px;font-size:1.3rem;color:var(--char)}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .card.dark{background:var(--char);color:#fff;border-color:var(--char)}
+  .card.dark h3{color:#fff}.card.dark p{color:#c3c8d0}
+  @media(max-width:880px){.grid{grid-template-columns:1fr}}
+
+  .story{background:var(--sand)}
+  .story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  .badge{background:var(--char);color:#fff;border-radius:18px;padding:36px;position:relative;overflow:hidden}
+  .badge .yr{font-family:Oswald,sans-serif;font-size:4.6rem;line-height:1;color:var(--red)}
+  .badge p{margin:8px 0 0;color:#c3c8d0}
+  .badge b{color:#fff}
+  .list{list-style:none;padding:0;margin:20px 0 0}
+  .list li{display:flex;gap:12px;padding:8px 0;font-weight:600}
+  @media(max-width:880px){.story .wrap{grid-template-columns:1fr}}
+
+  .reviews{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+  .rev{border:1px solid var(--line);border-radius:var(--r);padding:26px}
+  .stars{color:#f5a623;letter-spacing:2px}
+  .rev p{font-size:1.08rem;margin:10px 0 12px}
+  @media(max-width:880px){.reviews{grid-template-columns:1fr}}
+
+  .contact{background:var(--char);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  .contact h2{color:#fff}
+  .info{margin-top:22px;display:grid;gap:12px}
+  .info div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.06);border-radius:12px;padding:15px}
+  .info span{color:#b9bec7;font-size:.94rem}
+  .info a{text-decoration:none}
+  form{background:#fff;color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f8ee;color:#16683a;padding:12px 14px;border-radius:10px;font-weight:600}
+  @media(max-width:880px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  footer{background:#0e0f12;color:#8b919b;padding:30px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:880px){.callbar{display:block}body{padding-bottom:72px}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Nunez Roofing by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Nunez Roofing website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 22 20 7l17 15" fill="none" stroke="#d62b2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M9 20v14h22V20" fill="none" stroke="#fff" stroke-width="3"/><path d="M17 34v-8h6v8" fill="#fff"/></svg>
+      <span>Nunez Roofing<small>KNOXVILLE, TN</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Roofing</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-red" href="tel:+18652551477">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span>865-255-1477</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="tag">Shingle · Metal · Commercial</span>
+      <h1>A Nunez roof means <em>quality.</em></h1>
+      <p class="lead">Quality roofing with impeccable service. Honest, trustworthy residential and commercial metal and shingle roofing in Knoxville, done right the first time, every time.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="tel:+18652551477">Call 865-255-1477</a>
+        <a class="btn btn-line" href="#contact">Book a roof assessment</a>
+      </div>
+    </div>
+    <svg class="roofart" viewBox="0 0 460 300" aria-hidden="true">
+      <defs>
+        <pattern id="seam" width="26" height="10" patternUnits="userSpaceOnUse"><rect width="26" height="10" fill="#3a3f48"/><rect width="3" height="10" fill="#5b616c"/></pattern>
+        <pattern id="shing" width="34" height="18" patternUnits="userSpaceOnUse"><rect width="34" height="18" fill="#2b2f36"/><path d="M0 17.5h34M17 9v9M0 9h34M0 0v9M34 0v9" stroke="#41464f" stroke-width="1.5"/></pattern>
+      </defs>
+      <path d="M20 170 230 40l210 130Z" fill="url(#seam)"/>
+      <path d="M230 40 440 170h-60L230 75Z" fill="#d62b2b" opacity=".9"/>
+      <path d="M12 172 230 36l218 136" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="60" y="170" width="340" height="120" fill="url(#shing)"/>
+      <rect x="196" y="210" width="68" height="80" fill="#17191d" stroke="#d62b2b" stroke-width="3"/>
+      <rect x="96" y="200" width="60" height="46" fill="#17191d" stroke="#5b616c" stroke-width="3"/>
+      <rect x="304" y="200" width="60" height="46" fill="#17191d" stroke="#5b616c" stroke-width="3"/>
+      <rect x="300" y="70" width="28" height="56" fill="#5b616c"/>
+    </svg>
+  </div>
+  <svg class="ridge" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 720 8l720 52Z" fill="#fff"/></svg>
+</section>
+
+<div class="wrap strip">
+  <div>🏠 Residential &amp; commercial</div>
+  <div>🔩 Standing seam &amp; classic rib metal</div>
+  <div>🧱 Authorized Brava contractor</div>
+  <div>📍 Knoxville &amp; Farragut, TN</div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we install</div>
+    <h2>Roofing systems built to last</h2>
+    <p class="intro">Never compromise the integrity of your roof. From classic shingles to standing seam metal, Nunez Roofing does residential and commercial work across Knoxville.</p>
+    <div class="grid">
+      <div class="card dark">
+        <div class="ico" style="background:rgba(255,255,255,.1)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M8 20v-8M12 20v-8M16 20v-8"/></svg></div>
+        <h3>Metal Roofing</h3>
+        <p>3' panel classic rib and standing seam systems with hidden fasteners, for a clean look and long life.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><path d="M3 8h18M3 13h18M3 18h18M8 8v5M16 8v5M12 13v5"/></svg></div>
+        <h3>Shingle Roofing</h3>
+        <p>Quality shingles over synthetic felt underlayment, installed with durability in mind.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M7 7V4h10v3M3 12h18"/></svg></div>
+        <h3>Commercial Roofing</h3>
+        <p>Durable, long-lasting roofing systems for commercial properties around Knoxville.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><path d="M4 6h7v6H4zM13 6h7v6h-7zM8 14h8v6H8z"/></svg></div>
+        <h3>Brava Roof Tiles</h3>
+        <p>Brava roof tiles, installed by an authorized Brava contractor.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><path d="m12 3 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9L3.5 9.2l5.9-.8Z"/></svg></div>
+        <h3>Specialty Roofing</h3>
+        <p>Slate, decorative metal and other premium materials for homes that need something special.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div>
+        <h3>Roof Assessments</h3>
+        <p>Not sure what your roof needs? Book a roof assessment by phone or online.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Our story</div>
+      <h2>Roofing runs in the family</h2>
+      <p class="intro">Owner Jwaly Nunez grew up around roofing, with many family members in the trade, and learned the craft with their support. He set up Nunez Roofing LLC in 2015, and he sees roofing as an art form.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Honest &amp; trustworthy service</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Done right the first time, every time</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Based on Felty Drive in Knoxville</li>
+      </ul>
+    </div>
+    <div class="badge">
+      <div style="font-weight:800;letter-spacing:.16em;font-size:.78rem;color:#aab0ba">EST.</div>
+      <div class="yr">2015</div>
+      <p><b>Nunez Roofing LLC</b><br>Residential &amp; commercial roofing, Knoxville, Tennessee</p>
+      <svg viewBox="0 0 200 60" style="position:absolute;right:-10px;bottom:-6px;width:180px;opacity:.18" aria-hidden="true"><path d="M0 60 100 5l100 55" fill="none" stroke="#fff" stroke-width="8"/></svg>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="eyebrow">Reviews</div>
+    <h2>What homeowners say</h2>
+    <div class="reviews">
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“They put a brand new metal roof on my house and Wally is very professional.”</p>
+        <b>Nunez Roofing customer</b>
+      </div>
+      <div class="rev" style="background:var(--sand);border-color:transparent">
+        <div class="eyebrow" style="letter-spacing:.1em">On the live site</div>
+        <p>Your best Google reviews and project photos appear here, so new customers see your work right away.</p>
+        <b style="color:var(--muted)">Space reserved for real reviews</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Get in touch</div>
+      <h2>Ready for a roof you can count on?</h2>
+      <p style="color:#c3c8d0;font-size:1.06rem">Call, email, or send a quick request to book your roof assessment.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><a href="tel:+18652551477"><b>865-255-1477</b></a><br><span>Call to schedule an assessment</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><a href="mailto:nunezroofing11@gmail.com"><b>nunezroofing11@gmail.com</b></a></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d62b2b" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>4340 Felty Drive</b><br><span>Knoxville, TN 37921 · Serving Knoxville, Farragut &amp; East Tennessee</span></div></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--char);font-size:1.5rem">Book a roof assessment</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(865) 555-0123"></label>
+      </div>
+      <label>Property address<input placeholder="Street, city"></label>
+      <label>What do you need?
+        <select>
+          <option>Metal roof</option><option>Shingle roof</option><option>Brava roof tiles</option>
+          <option>Commercial roofing</option><option>Slate / specialty roofing</option><option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Tell us about the roof<textarea rows="4" placeholder="e.g. 20-year-old shingles, thinking about switching to metal"></textarea></label>
+      <button class="btn btn-red" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Nunez Roofing LLC · Knoxville, Tennessee</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-red" href="tel:+18652551477">📞 Call Nunez Roofing: 865-255-1477</a></div>
+</body>
+</html>

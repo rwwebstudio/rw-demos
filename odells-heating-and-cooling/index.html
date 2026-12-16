@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Odell's Heating &amp; Cooling · Website concept by R.W Web Studio</title>
+<style>
+  :root{
+    --deep:#0d2a4a; --deep2:#143c66; --cool:#2a9df4; --ice:#eaf5fe; --heat:#e8452c; --heat2:#fdecea;
+    --ink:#16202c; --muted:#5a6676; --line:#e2e8ef; --r:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  .concept{background:#000;color:#cfd8e6;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:var(--cool)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.2rem;color:var(--deep);line-height:1.1}
+  .logo small{display:block;font-weight:700;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;margin-top:3px;background:linear-gradient(90deg,var(--heat),var(--cool));-webkit-background-clip:text;background-clip:text;color:transparent}
+  nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a{text-decoration:none}nav a:hover{color:var(--cool)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+  .btn-heat{background:var(--heat);color:#fff;box-shadow:0 8px 22px -10px rgba(232,69,44,.8)}
+  .btn-heat:hover{filter:brightness(1.06)}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  @media(max-width:880px){nav ul{display:none}.nav .btn{padding:10px 14px;font-size:.9rem}}
+  @media(max-width:420px){.nav .btn .t{display:none}}
+
+  .hero{background:radial-gradient(800px 420px at 95% 0%,rgba(42,157,244,.55),transparent 60%),radial-gradient(700px 380px at 0% 100%,rgba(232,69,44,.35),transparent 60%),linear-gradient(160deg,var(--deep),var(--deep2));color:#fff}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:80px;padding-bottom:90px}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;display:inline-block}
+  h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.06;margin:18px 0;letter-spacing:-.02em}
+  h1 .h{color:#ff8a6f}h1 .c{color:#8fd0ff}
+  .lead{font-size:1.12rem;color:#c9d6ea;max-width:34rem;margin:0 0 28px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .dial{background:#fff;color:var(--ink);border-radius:26px;padding:26px;box-shadow:0 30px 60px -22px rgba(0,0,0,.5);text-align:center}
+  .dial svg{width:100%;max-width:230px}
+  .dial b{display:block;font-size:1.15rem;color:var(--deep);margin-top:6px}
+  .dial span{color:var(--muted);font-size:.92rem}
+  @media(max-width:880px){.hero .wrap{grid-template-columns:1fr;padding-top:54px;padding-bottom:64px}}
+
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative}
+  .trust div{background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px -20px rgba(13,42,74,.4);border-radius:var(--r);padding:16px;font-weight:700;color:var(--deep);font-size:.94rem;display:flex;gap:10px;align-items:center}
+  @media(max-width:880px){.trust{grid-template-columns:1fr 1fr;margin-top:20px}}
+
+  section{padding:80px 0}
+  .eyebrow{color:var(--heat);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.8rem,3.5vw,2.6rem);line-height:1.12;margin:10px 0 14px;color:var(--deep);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:42rem;font-size:1.06rem}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:#fff;transition:.2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(13,42,74,.35);border-color:transparent}
+  .ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px}
+  .ico.c{background:var(--ice)}.ico.h{background:var(--heat2)}
+  .card h3{margin:0 0 6px;color:var(--deep)}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .card.feature{background:var(--deep);border-color:var(--deep)}
+  .card.feature h3{color:#fff}.card.feature p{color:#c9d6ea}
+  @media(max-width:880px){.grid{grid-template-columns:1fr}}
+
+  .values{background:var(--ice)}
+  .values .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .v{background:#fff;border-radius:16px;padding:22px}
+  .v b{display:block;color:var(--deep);font-size:1.05rem;margin-bottom:4px}
+  .v span{color:var(--muted);font-size:.92rem}
+  @media(max-width:880px){.values .wrap{grid-template-columns:1fr}}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .chips span{background:var(--ice);color:var(--deep);font-weight:700;padding:8px 14px;border-radius:999px;font-size:.92rem}
+
+  .reviews{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+  .rev{border:1px dashed #c9d6e5;border-radius:var(--r);padding:28px;background:#f8fbfe}
+  .rev b{color:var(--muted)}
+  @media(max-width:880px){.reviews{grid-template-columns:1fr}}
+
+  .contact{background:linear-gradient(160deg,var(--deep),var(--deep2));color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:46px}
+  .contact h2{color:#fff}
+  .info{margin-top:24px;display:grid;gap:12px}
+  .info div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.07);border-radius:14px;padding:15px}
+  .info span{color:#c9d6ea;font-size:.94rem}
+  form{background:#fff;color:var(--ink);border-radius:24px;padding:28px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cool)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:12px;font-weight:600}
+  @media(max-width:880px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  footer{background:#071a30;color:#8fa0bb;padding:30px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:880px){.callbar{display:block}body{padding-bottom:72px}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Odell's Heating &amp; Cooling by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Odell's Heating &amp; Cooling website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="#0d2a4a"/>
+        <path d="M20 6c-5 6-8 10-8 14.5A8 8 0 0 0 20 28.5" fill="#e8452c"/>
+        <path d="M20 12v22M13 16l14 14M27 16 13 30" stroke="#8fd0ff" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span>Odell's<small>Heating &amp; Cooling</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#area">Service Area</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-heat" href="tel:+18653358040">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span class="t">(865) 335-8040</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i> Family-owned in Knoxville since 2002</span>
+      <h1>Your comfort is our <span class="h">commit</span><span class="c">ment.</span></h1>
+      <p class="lead">Heating and air installation, repair and maintenance from a Knoxville family business founded by two brothers, one a proud veteran. Emergency service nights and weekends.</p>
+      <div class="cta">
+        <a class="btn btn-heat" href="tel:+18653358040">Call (865) 335-8040</a>
+        <a class="btn btn-ghost" href="#contact">Request service online</a>
+      </div>
+    </div>
+    <div class="dial">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2a9df4"/><stop offset="1" stop-color="#e8452c"/></linearGradient></defs>
+        <circle cx="100" cy="100" r="86" fill="#f4f8fc"/>
+        <path d="M38 146A76 76 0 1 1 162 146" fill="none" stroke="#e2e8ef" stroke-width="14" stroke-linecap="round"/>
+        <path d="M38 146A76 76 0 0 1 150 44" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round"/>
+        <text x="100" y="112" text-anchor="middle" font-size="46" font-weight="800" fill="#0d2a4a" font-family="Segoe UI,Arial,sans-serif">72°</text>
+        <text x="100" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#5a6676" font-family="Segoe UI,Arial,sans-serif" letter-spacing="2">COMFORT</text>
+      </svg>
+      <b>Comfortable all year round</b>
+      <span>Trust us to keep your home comfortable, summer and winter.</span>
+    </div>
+  </div>
+</section>
+
+<div class="wrap trust">
+  <div>🏠 Family operated</div>
+  <div>🇺🇸 Veteran co-founded</div>
+  <div>🌙 Nights &amp; weekend emergencies</div>
+  <div>🔧 80+ years combined experience</div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Heating &amp; cooling services</h2>
+    <p class="intro">From a new system to a strange noise in the ductwork, Odell's handles residential HVAC across the Knoxville area.</p>
+    <div class="grid">
+      <div class="card feature">
+        <div class="ico" style="background:rgba(255,255,255,.12)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg></div>
+        <h3>HVAC Repair</h3><p>Fast diagnosis and repair when your heat or air stops keeping up, including emergency repairs.</p>
+      </div>
+      <div class="card">
+        <div class="ico c"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2a9df4" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4"/></svg></div>
+        <h3>Installation &amp; Replacement</h3><p>New and replacement systems, including high-efficiency units that may qualify for tax incentives.</p>
+      </div>
+      <div class="card">
+        <div class="ico h"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8452c" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Maintenance</h3><p>Regular tune-ups that keep your system efficient and catch small problems early.</p>
+      </div>
+      <div class="card">
+        <div class="ico h"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8452c" stroke-width="2"><path d="M12 3c-3 4-5 6.5-5 9.5a5 5 0 0 0 10 0C17 9.5 15 7 12 3Z"/></svg></div>
+        <h3>Heat Pumps</h3><p>Heat pump installation and service for efficient heating and cooling in one system.</p>
+      </div>
+      <div class="card">
+        <div class="ico c"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2a9df4" stroke-width="2"><rect x="2" y="6" width="20" height="8" rx="2"/><path d="M6 18c0 1 .5 2 1.5 2M12 18v2M18 18c0 1-.5 2-1.5 2"/></svg></div>
+        <h3>Ductless Systems</h3><p>Ductless mini-splits for additions, garages and rooms the main system can't reach.</p>
+      </div>
+      <div class="card">
+        <div class="ico c"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2a9df4" stroke-width="2"><path d="M3 8h12a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></svg></div>
+        <h3>Ductwork, Ventilation &amp; Air Quality</h3><p>Ductwork repair, ventilation and indoor air quality testing for cleaner air at home.</p>
+      </div>
+      <div class="card">
+        <div class="ico h"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8452c" stroke-width="2"><path d="M4 12h6m4 0h6M10 8v8m4-8v8"/></svg></div>
+        <h3>Gas Pipe Installation</h3><p>Gas piping installed for furnaces and appliances.</p>
+      </div>
+      <div class="card">
+        <div class="ico c"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2a9df4" stroke-width="2"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>New Construction</h3><p>Complete HVAC systems for new homes, planned and installed from the ground up.</p>
+      </div>
+      <div class="card">
+        <div class="ico h"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8452c" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg></div>
+        <h3>Residential HVAC</h3><p>Whole-home heating and cooling care, with Goodman, Daikin and Amana equipment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="values" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">About Odell's</div>
+      <h2>Quality HVAC solutions for our community</h2>
+      <p class="intro">Odell's Heating &amp; Cooling is a family-owned Knoxville business, founded in 2002 by two dedicated brothers, one of them a proud veteran. Today the team brings over 80 years of combined experience to every home.</p>
+    </div>
+    <div class="vgrid">
+      <div class="v"><b>Integrity</b><span>Honesty and transparency in all our dealings.</span></div>
+      <div class="v"><b>Family Operated</b><span>A local family business, not a call center.</span></div>
+      <div class="v"><b>Customer Focus</b><span>Your comfort is our commitment.</span></div>
+      <div class="v"><b>Reliability</b><span>Rely on us for all your HVAC requirements.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="eyebrow">Service area</div>
+    <h2>Proudly serving East Tennessee</h2>
+    <p class="intro">Based on Central View Road in Knoxville and serving homes across the region.</p>
+    <div class="chips">
+      <span>Knoxville</span><span>Powell</span><span>Halls</span><span>Farragut</span><span>Clinton</span><span>Maynardville</span>
+      <span>Alcoa</span><span>Maryville</span><span>Louisville</span><span>Lenoir City</span><span>Loudon</span><span>Sevierville</span><span>Vonore</span>
+    </div>
+    <div class="reviews">
+      <div class="rev">
+        <div class="eyebrow" style="letter-spacing:.1em">On the live site</div>
+        <p>Your best Google reviews appear here, so new customers see your reputation right away.</p>
+        <b>Space reserved for real reviews</b>
+      </div>
+      <div class="rev">
+        <div class="eyebrow" style="letter-spacing:.1em">Seasonal tips</div>
+        <p>A simple spot for your latest maintenance reminders and HVAC tips, kept up to date.</p>
+        <b>Space reserved for your updates</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:#ff8a6f">Get in touch</div>
+      <h2>Too hot? Too cold? Let's fix it.</h2>
+      <p style="color:#c9d6ea;font-size:1.06rem">Call us, or send a quick request and we'll get back to you.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a6f" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><b><a href="tel:+18653358040" style="text-decoration:none">(865) 335-8040</a></b><br><span>Emergency services nights &amp; weekends</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a6f" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>4612 Central View Road NW</b><br><span>Knoxville, TN 37912</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a6f" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Mon–Fri, 8:00am – 5:00pm</b><br><span>Saturday &amp; Sunday closed</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a6f" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>odellshvac09@yahoo.com</b></div></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--deep);font-size:1.4rem">Request service</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(865) 555-0123"></label>
+      </div>
+      <label>What do you need?
+        <select>
+          <option>Heating or AC repair</option><option>New system / replacement</option><option>Maintenance tune-up</option>
+          <option>Heat pump</option><option>Ductless system</option><option>Ductwork / air quality</option><option>Something else</option>
+        </select>
+      </label>
+      <label>Tell us a little more<textarea rows="4" placeholder="e.g. Upstairs isn't cooling, system runs all day"></textarea></label>
+      <button class="btn btn-heat" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Odell's Heating &amp; Cooling · Knoxville, Tennessee</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-heat" href="tel:+18653358040">📞 Call Odell's: (865) 335-8040</a></div>
+</body>
+</html>

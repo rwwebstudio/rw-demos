@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maid to Conquer · Website concept by R.W Web Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1b2250; --navy2:#2a3270; --violet:#6c5ce7; --lav:#efedff; --gold:#f5b700;
+    --ink:#1c1f33; --muted:#5d6180; --line:#e4e4f0; --r:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Outfit,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  .concept{background:#000;color:#d4d6e2;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:#3b82f6}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.3rem;color:var(--navy);line-height:1.1}
+  .logo small{display:block;font-weight:600;font-size:.68rem;letter-spacing:.18em;color:var(--violet);text-transform:uppercase}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a{text-decoration:none}nav a:hover{color:var(--violet)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+  .btn-gold{background:var(--gold);color:var(--navy);box-shadow:0 10px 24px -12px rgba(245,183,0,.9)}
+  .btn-gold:hover{filter:brightness(1.05)}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+  @media(max-width:860px){nav ul{display:none}.nav .btn span{display:none}}
+
+  .hero{background:radial-gradient(900px 480px at 90% -10%,#6c5ce7 0%,transparent 60%),linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:86px}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  h1{font-size:clamp(2.5rem,5.8vw,4.3rem);line-height:1.02;margin:18px 0;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--gold)}
+  .lead{font-size:1.15rem;color:#cfd2ec;max-width:33rem;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .shield{max-width:340px;width:100%;justify-self:center}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:46px}.shield{max-width:220px}}
+
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-28px;position:relative}
+  .trust div{background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px -22px rgba(27,34,80,.5);border-radius:16px;padding:16px;font-weight:700;color:var(--navy);display:flex;gap:10px;align-items:center;font-size:.94rem}
+  @media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+
+  section{padding:80px 0}
+  .eyebrow{color:var(--violet);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.9rem,3.8vw,2.7rem);line-height:1.1;margin:10px 0 14px;color:var(--navy);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:40rem;font-size:1.06rem}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:.2s;background:#fff}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(27,34,80,.4);border-color:transparent}
+  .ico{width:50px;height:50px;border-radius:14px;background:var(--lav);display:grid;place-items:center;margin-bottom:14px}
+  .card h3{margin:0 0 6px;color:var(--navy)}
+  .card p{margin:0;color:var(--muted);font-size:.96rem}
+  .card.feature{background:var(--navy);border-color:transparent}
+  .card.feature h3{color:#fff}.card.feature p{color:#cfd2ec}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+
+  .why{background:var(--lav)}
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+  .list{list-style:none;padding:0;margin:22px 0 0}
+  .list li{display:flex;gap:12px;padding:9px 0;font-weight:600}
+  .big{background:#fff;border-radius:24px;padding:38px;box-shadow:0 20px 50px -28px rgba(27,34,80,.4)}
+  .big p{font-size:1.7rem;font-weight:800;color:var(--navy);margin:0;line-height:1.2}
+  .big p em{font-style:normal;color:var(--violet)}
+  .big small{display:block;margin-top:14px;color:var(--muted);font-weight:600}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr}}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .chips span{background:var(--lav);color:var(--navy);padding:9px 16px;border-radius:999px;font-weight:700;font-size:.93rem}
+
+  .reviews{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+  .rev{border:1px dashed var(--line);background:#fafaff;border-radius:var(--r);padding:26px}
+  @media(max-width:860px){.reviews{grid-template-columns:1fr}}
+
+  .contact{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:46px}
+  .contact h2{color:#fff}
+  .info{margin-top:22px;display:grid;gap:12px}
+  .info>div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:14px;padding:16px}
+  .info span{color:#cfd2ec;font-size:.94rem}
+  form{background:#fff;color:var(--ink);border-radius:22px;padding:28px;display:grid;gap:13px;align-self:start}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--violet)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:12px;font-weight:700}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  footer{background:#11163a;color:#9a9ec0;padding:30px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:72px}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Maid to Conquer by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Maid to Conquer website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 3l14 5v10c0 9-6 15.5-14 19C12 33.5 6 27 6 18V8Z" fill="#1b2250"/>
+        <path d="M12 21l3-7 5 5 5-5 3 7Z" fill="#f5b700"/>
+        <rect x="12" y="22.5" width="16" height="3" rx="1.5" fill="#f5b700"/>
+      </svg>
+      <span>Maid to Conquer<small>Knoxville, TN</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why us</a></li>
+      <li><a href="#areas">Areas</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-gold" href="tel:+18659735099">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span>865-973-5099</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="pill">👑 Locally owned &amp; operated in Knoxville</span>
+      <h1>We don't just clean. <em>We conquer dirt.</em></h1>
+      <p class="lead">Residential and commercial cleaning for Knoxville homes, offices and job sites, with eco-friendly products and a satisfaction guarantee.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="tel:+18659735099">Call now &amp; schedule today</a>
+        <a class="btn btn-ghost" href="#contact">Request a quote</a>
+      </div>
+    </div>
+    <svg class="shield" viewBox="0 0 300 330" aria-hidden="true">
+      <path d="M150 12l118 42v88c0 80-50 136-118 172C82 278 32 222 32 142V54Z" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.25)" stroke-width="3"/>
+      <path d="M150 48l84 30v66c0 58-36 99-84 125-48-26-84-67-84-125V78Z" fill="#fff"/>
+      <path d="M98 170l14-44 38 34 38-34 14 44Z" fill="#f5b700"/>
+      <rect x="98" y="176" width="104" height="14" rx="7" fill="#f5b700"/>
+      <g fill="#6c5ce7"><circle cx="112" cy="122" r="7"/><circle cx="150" cy="150" r="7"/><circle cx="188" cy="122" r="7"/></g>
+      <g fill="#f5b700"><path d="M246 40l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z"/><path d="M50 250l4 9 9 4-9 4-4 9-4-9-9-4 9-4Z"/></g>
+      <text x="150" y="226" text-anchor="middle" fill="#1b2250" font-family="Outfit,sans-serif" font-weight="800" font-size="17" letter-spacing="2">SATISFACTION</text>
+      <text x="150" y="246" text-anchor="middle" fill="#6c5ce7" font-family="Outfit,sans-serif" font-weight="800" font-size="14" letter-spacing="3">GUARANTEED</text>
+    </svg>
+  </div>
+</section>
+
+<div class="wrap trust">
+  <div>🛡️ Background-checked teams</div>
+  <div>✅ Insured</div>
+  <div>🌿 Eco-friendly products</div>
+  <div>🏢 Homes &amp; businesses</div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Providing the best services for our customers</h2>
+    <p class="intro">From weekly house cleaning to post-construction cleanup, Maid to Conquer makes your space shine.</p>
+    <div class="grid">
+      <div class="card feature">
+        <div class="ico" style="background:rgba(255,255,255,.12)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11l9-7 9 7v9H3Z"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>House Cleaning</h3>
+        <p>Thorough cleaning scheduled around your routine, down to baseboards and air vents.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2m4 0h2M8 11h2m4 0h2M8 15h2m4 0h2"/></svg></div>
+        <h3>Commercial Office Cleaning</h3>
+        <p>Eco-friendly cleaning that keeps your workplace tidy and professional.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2"><path d="M2 20h20M5 20V10l7-5 7 5v10"/><path d="M10 20v-5h4v5"/></svg></div>
+        <h3>Construction Cleanup</h3>
+        <p>Detailed cleanup that gets post-construction sites ready for move-in.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg></div>
+        <h3>Window Cleaning</h3>
+        <p>Streak-free windows, inside and out, for homes and businesses.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2"><path d="M4 18h16M6 18c0-4 2-8 6-8s6 4 6 8"/><path d="M12 6V3"/></svg></div>
+        <h3>Carpet Cleaning</h3>
+        <p>Deep cleaning that lifts dirt, allergens and odors out of your carpets.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9m-3 3 3 3m-6 0 2 2"/></svg></div>
+        <h3>Turn Key Cleaning</h3>
+        <p>Fast, thorough prep so properties are ready for new tenants or buyers.</p>
+      </div>
+    </div>
+    <p class="intro" style="margin-top:22px">Also offering <b style="color:var(--navy)">residential &amp; commercial janitorial work</b> and <b style="color:var(--navy)">event cleaning</b>.</p>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Why Maid to Conquer</div>
+      <h2>Local roots. Thorough work. No excuses.</h2>
+      <p class="intro">Maid to Conquer is Knoxville's locally owned residential and commercial cleaning service, built to deliver more than just cleanliness: reliable, trustworthy service that respects your time and your space.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Background-checked, insured teams</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Transparent pricing</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Service tailored to your type of property</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>If something isn't right, we fix it</li>
+      </ul>
+    </div>
+    <div class="big">
+      <p>We don't just clean. <em>We conquer dirt.</em></p>
+      <small>The Maid to Conquer promise</small>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="eyebrow">Service area</div>
+    <h2>Serving Knoxville &amp; nearby</h2>
+    <div class="chips">
+      <span>Knoxville</span><span>Farragut</span><span>Concord</span><span>Hardin Valley</span><span>Cedar Bluff</span><span>Bearden</span><span>Karns</span><span>Powell</span><span>Halls</span><span>Fountain City</span><span>Oak Ridge</span><span>Maryville</span><span>Lenoir City</span><span>Loudon</span>
+    </div>
+    <div class="reviews" id="reviews">
+      <div class="rev">
+        <div class="eyebrow" style="letter-spacing:.1em">On the live site</div>
+        <p>Your best Google reviews appear here, so new clients see your reputation right away.</p>
+        <b style="color:var(--muted)">Space reserved for real reviews</b>
+      </div>
+      <div class="rev">
+        <div class="eyebrow" style="letter-spacing:.1em">On the live site</div>
+        <p>Before-and-after highlights from real jobs can go here too, with your clients' permission.</p>
+        <b style="color:var(--muted)">Space reserved for real reviews</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:var(--gold)">Get in touch</div>
+      <h2>Ready for a cleaner space?</h2>
+      <p style="color:#cfd2ec;font-size:1.06rem">Call anytime, or send a quick request and we'll get back to you with a quote.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f5b700" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><b><a href="tel:+18659735099" style="text-decoration:none">865-973-5099</a></b><br><span>Call anytime</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f5b700" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Knoxville, TN 37932</b><br><span>Serving Knoxville, Farragut, Maryville, Oak Ridge &amp; more</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f5b700" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>maidtoconquer@gmail.com</b></div></div>
+      </div>
+    </div>
+    <form id="req" onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--navy);font-size:1.45rem">Request a quote</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(865) 555-0123"></label>
+      </div>
+      <label>Service
+        <select>
+          <option>House cleaning</option><option>Commercial office cleaning</option><option>Construction cleanup</option>
+          <option>Window cleaning</option><option>Carpet cleaning</option><option>Turn key cleaning</option><option>Something else</option>
+        </select>
+      </label>
+      <label>Tell us about the space<textarea rows="4" placeholder="e.g. 3 bed / 2 bath home in Farragut, every other week"></textarea></label>
+      <button class="btn btn-gold" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Maid to Conquer · Knoxville, Tennessee</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-gold" href="tel:+18659735099">📞 Call Maid to Conquer: 865-973-5099</a></div>
+</body>
+</html>
