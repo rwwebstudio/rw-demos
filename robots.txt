@@ -1,2 +1,5 @@
 User-agent: *
+Allow: /rw-demos/$
+Allow: /rw-demos/index.html
+Allow: /rw-demos/assets/
 Disallow: /
