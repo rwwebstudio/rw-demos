@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hensley's Plumbing Solutions · Website concept by R.W Web Studio</title>
+<style>
+  :root{
+    --black:#111111; --char:#1c1c1c; --char2:#262626; --orange:#d2691e; --orange2:#f08a3c; --cream:#fdf3ea;
+    --ink:#1d1d1f; --muted:#5f5f66; --line:#ececec; --r:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+
+  /* concept banner */
+  .concept{background:#000;color:#cfd8e6;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:#3b82f6}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(17,17,17,.97);backdrop-filter:blur(8px);border-bottom:1px solid #2b2b2b}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.15rem;color:#fff;line-height:1.15}
+  .logo small{display:block;font-weight:700;font-size:.66rem;letter-spacing:.18em;color:var(--orange2);text-transform:uppercase;margin-top:3px}
+  .mark{width:42px;height:42px;flex:none}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:#c9c9cf}
+  nav a{text-decoration:none}nav a:hover{color:var(--orange2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;white-space:nowrap}
+  .btn-or{background:var(--orange);color:#fff;box-shadow:0 8px 22px -8px rgba(210,105,30,.75)}
+  .btn-or:hover{background:#bf5d17}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+  @media(max-width:860px){nav ul{display:none}.nav .btn span{display:none}.nav .btn{padding:12px 14px}}
+
+  /* hero */
+  .hero{background:radial-gradient(900px 480px at 90% -10%,rgba(210,105,30,.45) 0%,transparent 60%),linear-gradient(160deg,var(--black) 0%,var(--char2) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:84px;padding-bottom:110px}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;display:inline-block}
+  h1{font-size:clamp(2.4rem,5.2vw,4rem);line-height:1.05;margin:18px 0 14px;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--orange2)}
+  .tag{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--orange2);margin:0 0 14px}
+  .hero p.lead{font-size:1.15rem;color:#cfcfd4;max-width:34rem;margin:0 0 30px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-card{background:#fff;color:var(--ink);border-radius:22px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border-top:6px solid var(--orange)}
+  .hero-card h3{margin:0 0 4px;font-size:1.2rem}
+  .hero-card .sub{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+  .hrow{display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line);font-size:.96rem}
+  .hrow b{font-weight:700}
+  .hrow.em{color:var(--orange);font-weight:700}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:70px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:56px}}
+
+  /* trust strip */
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-10px;padding-bottom:20px}
+  .trust div{background:var(--cream);border-radius:var(--r);padding:18px;font-weight:700;color:var(--black);display:flex;gap:12px;align-items:center;font-size:.95rem}
+  @media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+
+  section{padding:84px 0}
+  .eyebrow{color:var(--orange);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;margin:10px 0 14px;color:var(--black);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:40rem;font-size:1.08rem}
+
+  /* services */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:.2s;background:#fff}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(0,0,0,.3);border-color:transparent}
+  .ico{width:52px;height:52px;border-radius:14px;background:var(--cream);display:grid;place-items:center;margin-bottom:16px}
+  .card h3{margin:0 0 8px;color:var(--black)}
+  .card p{margin:0;color:var(--muted);font-size:.96rem}
+  .card.feature{background:var(--black);color:#fff}
+  .card.feature h3{color:#fff}.card.feature p{color:#cfcfd4}
+  .more{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+  .more span{background:#f6f6f7;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-weight:600;font-size:.9rem}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+
+  /* why */
+  .why{background:var(--cream)}
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .big-quote{background:var(--black);color:#fff;border-radius:24px;padding:40px;position:relative;box-shadow:0 20px 50px -25px rgba(0,0,0,.5)}
+  .big-quote .q{font-size:5rem;line-height:.6;color:var(--orange2);font-family:Georgia,serif}
+  .big-quote p{font-size:1.5rem;font-weight:700;margin:10px 0 0;line-height:1.3}
+  .list{list-style:none;padding:0;margin:24px 0 0}
+  .list li{display:flex;gap:12px;padding:9px 0;font-weight:600}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr}}
+
+  /* area */
+  .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .areas span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);padding:10px 16px;border-radius:12px;font-weight:700}
+  .areas span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange)}
+  .reviews-note{margin-top:40px;background:#f6f6f7;border-radius:var(--r);padding:26px;display:flex;gap:16px;align-items:center}
+  .reviews-note p{margin:0;color:var(--muted)}
+
+  /* contact */
+  .contact{background:linear-gradient(160deg,var(--black),var(--char2));color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .contact h2{color:#fff}
+  .info{margin-top:24px;display:grid;gap:14px}
+  .info > div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.06);border-radius:14px;padding:16px}
+  .info span{color:#cfcfd4;font-size:.95rem}
+  .info a{text-decoration:none}
+  .info svg{flex:none}
+  form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;display:grid;gap:14px;align-self:start}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--orange)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:12px;font-weight:600}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  footer{background:#0a0a0a;color:#9a9aa2;padding:34px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  /* mobile call bar */
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Hensley's Plumbing Solutions by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Hensley's Plumbing Solutions website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg class="mark" viewBox="0 0 42 42" aria-hidden="true">
+        <rect width="42" height="42" rx="11" fill="#d2691e"/>
+        <path d="M27.5 9.5a6.5 6.5 0 0 0-8.3 8.2L10 26.9a2.6 2.6 0 0 0 3.7 3.7l9.2-9.2a6.5 6.5 0 0 0 8.2-8.3l-3.6 3.6-3.1-.6-.6-3.1Z" fill="#111"/>
+        <path d="M31 27.2l.9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1-1.5-1.5 2.1-.3Z" fill="#fff"/>
+      </svg>
+      <span>Hensley's Plumbing Solutions<small>Knoxville &amp; East TN</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Hensley's</a></li>
+      <li><a href="#area">Service Area</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-or" href="tel:+18656223190" aria-label="Call 865-622-3190">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span>865-622-3190</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i> Locally owned &amp; operated · Knoxville, TN</span>
+      <h1>Your problem.<br><em>Our solution.</em></h1>
+      <p class="tag">Fast · Honest · Reliable Plumbing Service</p>
+      <p class="lead">Drains, water heaters, sewer lines and fixtures, handled by a licensed and insured local team with over 30 years of combined plumbing experience.</p>
+      <div class="cta-row">
+        <a class="btn btn-or" href="tel:+18656223190">Call 865-622-3190</a>
+        <a class="btn btn-ghost" href="#contact">Request service online</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Office hours</h3>
+      <p class="sub">Emergency? Call any time.</p>
+      <div class="hrow"><b>Monday – Friday</b><span>8:00 am – 5:00 pm</span></div>
+      <div class="hrow"><b>Saturday &amp; Sunday</b><span>Closed</span></div>
+      <div class="hrow em"><span>24/7 emergency service</span><span>Available</span></div>
+      <a class="btn btn-or" href="tel:+18656223190" style="width:100%;justify-content:center;margin-top:12px">Call now</a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 30 480 30 720 0s480-30 720 0v30H0Z" fill="#fff"/></svg>
+</section>
+
+<div class="wrap trust">
+  <div>🔧 Licensed &amp; insured</div>
+  <div>🏠 Locally owned &amp; operated</div>
+  <div>⏱️ Fast response times</div>
+  <div>🚨 24/7 emergency service</div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Plumbing services for Knoxville &amp; East Tennessee</h2>
+    <p class="intro">From a clogged drain to a new tankless water heater, Hensley's handles the job with honest pricing and dependable work.</p>
+    <div class="grid">
+      <div class="card feature">
+        <div class="ico" style="background:rgba(255,255,255,.1)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f08a3c" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Emergency Plumbing</h3>
+        <p>24/7 emergency plumbing service throughout Knoxville, for the leaks and backups that can't wait.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></div>
+        <h3>Drain Cleaning</h3>
+        <p>Slow sinks, clogged tubs and backed-up drains cleared and flowing again.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M12 14c-1.3 0-2-1-2-2 0-1.5 2-3.5 2-3.5s2 2 2 3.5c0 1-.7 2-2 2Z"/></svg></div>
+        <h3>Water Heaters &amp; Tankless</h3>
+        <p>Water heater repair and installation, including tankless water heaters.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2"><path d="M3 12h6m6 0h6M9 8v8m6-8v8"/></svg></div>
+        <h3>Water &amp; Sewer Main</h3>
+        <p>Sewer line repair and water and sewer main work, from diagnosis to fix.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2"><path d="M5 10h14v3a7 7 0 0 1-14 0Z"/><path d="M9 20h6M12 4v6"/></svg></div>
+        <h3>Toilets &amp; Fixtures</h3>
+        <p>Toilet and fixture repair and replacement, plus garbage disposal repair.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Full-Service Plumbing</h3>
+        <p>Everyday plumbing repairs for homes across Knoxville and the surrounding communities.</p>
+      </div>
+    </div>
+    <div class="more">
+      <span>Water quality testing</span><span>Home inspections</span><span>Garbage disposal repair</span><span>Fixture replacement</span>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Why Hensley's</div>
+      <h2>Honest plumbing, fair pricing, dependable solutions</h2>
+      <p class="intro">That's our mission. We're a local plumbing company that treats every call like it's for a neighbor.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Over 30 years of combined experience</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Fast response times</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Honest pricing</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Licensed &amp; insured</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d2691e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Locally owned &amp; operated, serving East Tennessee</li>
+      </ul>
+    </div>
+    <div class="big-quote">
+      <div class="q">“</div>
+      <p>Your Problem.<br>Our Solution.</p>
+      <div style="margin-top:18px;color:#cfcfd4;font-weight:600">The Hensley's Plumbing Solutions promise</div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="eyebrow">Service area</div>
+    <h2>Proudly serving Knoxville &amp; East Tennessee</h2>
+    <p class="intro">Don't see your town? Give us a call and ask.</p>
+    <div class="areas">
+      <span>Knoxville</span><span>Powell</span><span>Halls</span><span>Karns</span><span>Fountain City</span><span>Clinton</span><span>Oak Ridge</span><span>Union County</span>
+    </div>
+    <div class="reviews-note">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="#ffb400" style="flex:none"><path d="m12 2 3 6.9 7.5.6-5.7 5 1.8 7.4L12 18l-6.6 3.9 1.8-7.4-5.7-5 7.5-.6Z"/></svg>
+      <p><b style="color:var(--ink)">Space reserved for real reviews.</b> On the live site, your best Google reviews appear here so new customers see your reputation right away.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:var(--orange2)">Schedule a service</div>
+      <h2>Need a plumber now?</h2>
+      <p style="color:#cfcfd4;font-size:1.08rem">Call us, or send a quick request and we'll get back to you.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f08a3c" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><a href="tel:+18656223190"><b>865-622-3190</b></a><br><span>24/7 emergency service available</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f08a3c" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Mon–Fri, 8:00 am – 5:00 pm</b><br><span>Saturday &amp; Sunday closed</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f08a3c" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Knoxville &amp; East Tennessee</b><br><span>Powell, Halls, Karns, Oak Ridge &amp; more</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f08a3c" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b style="word-break:break-all">HensleysPlumbingSolutions@gmail.com</b></div></div>
+      </div>
+    </div>
+    <form id="req" onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--black);font-size:1.4rem">Request service</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(865) 555-0123"></label>
+      </div>
+      <label>What do you need?
+        <select>
+          <option>Drain cleaning</option><option>Water heater / tankless</option><option>Sewer or water main</option>
+          <option>Toilet or fixture repair</option><option>Garbage disposal</option><option>Water quality testing</option><option>Something else</option>
+        </select>
+      </label>
+      <label>Tell us a little more<textarea rows="4" placeholder="e.g. Water heater is leaking in the garage"></textarea></label>
+      <button class="btn btn-or" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Hensley's Plumbing Solutions · Knoxville, Tennessee</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-or" href="tel:+18656223190">📞 Call Hensley's: 865-622-3190</a></div>
+</body>
+</html>
