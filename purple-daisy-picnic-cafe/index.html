@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Purple Daisy Picnic Cafe · Website concept by R.W Web Studio</title>
+<style>
+  :root{
+    --purple:#3b1d5e; --purple2:#5a2d8a; --daisy:#ffcf33; --daisy2:#fff6d6; --lav:#f6f0fc;
+    --ink:#23182f; --muted:#665b72; --line:#ece3f5; --r:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+
+  .concept{background:#000;color:#cfd8e6;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:#3b82f6}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.22rem;color:var(--purple);letter-spacing:-.01em}
+  .logo small{display:block;font-weight:700;font-size:.62rem;letter-spacing:.2em;color:#9a6a00;text-transform:uppercase}
+  .mark{width:42px;height:42px;flex:none}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a{text-decoration:none}nav a:hover{color:var(--purple2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;white-space:nowrap}
+  .btn-daisy{background:var(--daisy);color:#2b1a00;box-shadow:0 8px 22px -8px rgba(255,190,0,.85)}
+  .btn-daisy:hover{filter:brightness(1.04)}
+  .btn-purple{background:var(--purple2);color:#fff}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.38)}
+  @media(max-width:860px){nav ul{display:none}}
+  @media(max-width:480px){.nav .btn{display:none}.logo span{white-space:nowrap}}
+
+  .hero{background:radial-gradient(800px 480px at 90% -10%,rgba(255,207,51,.35) 0%,transparent 60%),linear-gradient(160deg,var(--purple) 0%,var(--purple2) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:84px;padding-bottom:110px;position:relative}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill i{width:8px;height:8px;border-radius:50%;background:var(--daisy);display:inline-block}
+  h1{font-size:clamp(2.4rem,5.2vw,4rem);line-height:1.05;margin:18px 0 18px;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--daisy)}
+  .hero p.lead{font-size:1.13rem;color:#e6dcf3;max-width:34rem;margin:0 0 30px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-card{background:#fff;color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);position:relative;z-index:1}
+  .hero-card h3{margin:0 0 4px;font-size:1.2rem}
+  .hero-card .sub{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+  .hours{width:100%;border-collapse:collapse;font-size:.95rem}
+  .hours td{padding:9px 0;border-top:1px solid var(--line)}
+  .hours td:last-child{text-align:right;font-weight:700}
+  .hours tr.off td:last-child{color:var(--muted);font-weight:500}
+  .note{margin-top:12px;background:var(--daisy2);color:#7a5600;border-radius:12px;padding:10px 12px;font-size:.88rem;font-weight:600}
+  .daisy-bg{position:absolute;right:-60px;top:-50px;width:240px;height:240px;opacity:.13}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:70px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:56px}}
+
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-10px;padding-bottom:20px}
+  .trust div{background:var(--lav);border-radius:var(--r);padding:18px;font-weight:700;color:var(--purple);display:flex;gap:12px;align-items:center;font-size:.95rem}
+  @media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+
+  section{padding:84px 0}
+  .eyebrow{color:var(--purple2);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;margin:10px 0 14px;color:var(--purple);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:40rem;font-size:1.08rem}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:.2s;background:#fff}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(59,29,94,.35);border-color:transparent}
+  .ico{width:52px;height:52px;border-radius:14px;background:var(--daisy2);display:grid;place-items:center;margin-bottom:16px}
+  .card .kicker{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .card h3{margin:4px 0 8px;color:var(--purple)}
+  .card p{margin:0;color:var(--muted);font-size:.96rem}
+  .card.feature{background:var(--purple);color:#fff}
+  .card.feature h3{color:#fff}.card.feature p,.card.feature .kicker{color:#e6dcf3}
+  .layers{display:grid;gap:6px;margin:14px 0 0}
+  .layers span{display:block;border-radius:8px;padding:6px 10px;font-size:.86rem;font-weight:700}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .extras{margin-top:30px;background:var(--lav);border-radius:var(--r);padding:22px 24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .extras b{margin-right:6px;color:var(--purple)}
+  .tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.9rem;font-weight:600}
+
+  .why{background:var(--daisy2)}
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .big-quote{background:#fff;border-radius:24px;padding:40px;position:relative;box-shadow:0 20px 50px -25px rgba(59,29,94,.3);overflow:hidden}
+  .big-quote .yr{font-size:clamp(2rem,5vw,2.8rem);font-weight:900;line-height:1.1;color:var(--purple2);position:relative;z-index:1}
+  .big-quote p{font-size:1.1rem;font-weight:600;color:var(--muted);margin:10px 0 0;position:relative;z-index:1;padding-right:40px}
+  .big-quote svg{position:absolute;right:-30px;bottom:-30px;width:130px;height:130px;opacity:.5}
+  .list{list-style:none;padding:0;margin:24px 0 0}
+  .list li{display:flex;gap:12px;padding:10px 0;font-weight:600}
+  .list svg{flex:none}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr}}
+
+  .contact{background:linear-gradient(160deg,var(--purple),var(--purple2));color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .contact h2{color:#fff}
+  .contact .eyebrow{color:var(--daisy)}
+  .info{margin-top:24px;display:grid;gap:14px}
+  .info>div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:14px;padding:16px}
+  .info span{color:#e6dcf3;font-size:.95rem}
+  .info a{text-decoration:none}
+  .info b{word-break:break-word}
+  form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--purple2)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:12px;font-weight:600}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+  @media(max-width:480px){form{padding:22px}}
+
+  footer{background:#1f0f33;color:#b9a8cc;padding:34px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Purple Daisy Picnic Cafe by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Purple Daisy Picnic Cafe website.
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="daisy">
+      <g fill="#fff">
+        <ellipse cx="50" cy="20" rx="11" ry="20"/><ellipse cx="50" cy="80" rx="11" ry="20"/>
+        <ellipse cx="20" cy="50" rx="20" ry="11"/><ellipse cx="80" cy="50" rx="20" ry="11"/>
+        <ellipse cx="29" cy="29" rx="11" ry="20" transform="rotate(-45 29 29)"/><ellipse cx="71" cy="71" rx="11" ry="20" transform="rotate(-45 71 71)"/>
+        <ellipse cx="71" cy="29" rx="11" ry="20" transform="rotate(45 71 29)"/><ellipse cx="29" cy="71" rx="11" ry="20" transform="rotate(45 29 71)"/>
+      </g>
+      <circle cx="50" cy="50" r="15" fill="#ffcf33"/>
+    </g>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#5a2d8a"/><g transform="translate(12 12) scale(.76)"><use href="#daisy"/></g></svg>
+      <span>The Purple Daisy<small>Picnic Cafe · St. Elmo</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#story">Our Spot</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#contact">Visit</a></li>
+    </ul></nav>
+    <a class="btn btn-daisy" href="tel:+14238226477">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      (423) 822-6477
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <svg class="daisy-bg" viewBox="0 0 100 100" aria-hidden="true"><use href="#daisy"/></svg>
+    <div>
+      <span class="pill"><i></i> At the foot of Lookout Mountain, next to the Incline</span>
+      <h1>World famous BBQ &amp; <em>picnic fare.</em></h1>
+      <p class="lead">Dine in or carry out in Historic St. Elmo: BBQ plates, the Rainbow sandwich, smoked chicken salad, banana pudding and more.</p>
+      <div class="cta-row">
+        <a class="btn btn-daisy" href="tel:+14238226477">Call for carry-out</a>
+        <a class="btn btn-ghost" href="#catering">Plan catering</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Hours</h3>
+      <p class="sub">4001 St. Elmo Ave · Chattanooga, TN 37409</p>
+      <table class="hours">
+        <tr><td>Monday – Saturday</td><td>11am – 8pm</td></tr>
+        <tr class="off"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <div class="note">Right beside the Historic Incline Railway.</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 30 480 30 720 0s480-30 720 0v30H0Z" fill="#fff"/></svg>
+</section>
+
+<div class="wrap trust">
+  <div>🌼 Historic St. Elmo</div>
+  <div>🍖 BBQ &amp; picnic fare</div>
+  <div>🥡 Dine in or carry out</div>
+  <div>🎉 Catering &amp; parties</div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="eyebrow">Picnic favorites</div>
+    <h2>Pack a picnic, or pull up a chair</h2>
+    <p class="intro">A few of the plates people come back for. On the live site, the full menu, drinks and specials sit right here, easy to read on any phone.</p>
+    <div class="grid">
+      <div class="card feature">
+        <span class="kicker">The signature</span>
+        <h3>The Rainbow Sandwich</h3>
+        <p>Three layers on crustless white and wheat bread, with chips and a pickle.</p>
+        <div class="layers">
+          <span style="background:#ffcf33;color:#2b1a00">Homemade chicken salad</span>
+          <span style="background:#ff9f6e;color:#3a1500">Homemade pimento cheese</span>
+          <span style="background:#9fe0a8;color:#0f3a16">Cucumber &amp; cream cheese</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2"><path d="M4 14h16M5 14c0 4 3 6 7 6s7-2 7-6M8 10c0-2 2-2 2-4M12 10c0-2 2-2 2-4M16 10c0-2 2-2 2-4"/></svg></div>
+        <span class="kicker">From the smoker</span>
+        <h3>BBQ plates</h3>
+        <p>Pulled pork, BBQ plates and combo plates, BBQ chicken sandwiches and ribs.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2"><ellipse cx="12" cy="13" rx="8" ry="6"/><path d="M8 9c1-3 7-3 8 0"/></svg></div>
+        <span class="kicker">Crowd pleaser</span>
+        <h3>BBQ potato</h3>
+        <p>A Purple Daisy favorite straight from the BBQ side of the menu.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2"><path d="M3 15c3-8 15-8 18 0"/><path d="M3 15h18"/></svg></div>
+        <span class="kicker">Handheld</span>
+        <h3>Tacos &amp; nachos</h3>
+        <p>Chicken and pork tacos, plus pork nachos.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2"><path d="M5 9h14l-1.5 11h-11Z"/><path d="M8 9c0-3 2-5 4-5s4 2 4 5"/></svg></div>
+        <span class="kicker">Lighter side</span>
+        <h3>Smoked chicken salad</h3>
+        <p>Plus chili, deli sandwiches, hot dogs and kids' corn dogs.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2"><path d="M6 10h12l-1 10H7Z"/><path d="M6 10c0-3 3-5 6-5s6 2 6 5"/></svg></div>
+        <span class="kicker">Save room</span>
+        <h3>Banana pudding</h3>
+        <p>The classic way to finish a picnic.</p>
+      </div>
+    </div>
+    <div class="extras">
+      <b>Also here:</b>
+      <span class="tag">Drinks</span>
+      <span class="tag">Daily specials</span>
+      <span class="tag">Gift cards</span>
+      <span class="tag">Online ordering</span>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="story">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Our spot</div>
+      <h2>A picnic cafe at the foot of Lookout Mountain</h2>
+      <p class="intro">The Purple Daisy sits in Historic St. Elmo, right next to the Incline Railway, serving dine-in and carry-out BBQ and picnic fare to locals and visitors alike.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Grab lunch before or after riding the Incline</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Dine in or carry out, Monday through Saturday</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5a2d8a" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Parties, private events and catering</li>
+      </ul>
+    </div>
+    <div class="big-quote">
+      <div class="yr">"World famous BBQ and Picnic fare"</div>
+      <p>The Purple Daisy Picnic Cafe, St. Elmo, Chattanooga.</p>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><g transform="translate(0 0)"><circle cx="50" cy="50" r="50" fill="#f6f0fc"/><g transform="translate(10 10) scale(.8)"><use href="#daisy"/></g></g></svg>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="catering">
+  <div class="wrap">
+    <div id="contact">
+      <div class="eyebrow">Catering &amp; visits</div>
+      <h2>Cater your next get-together</h2>
+      <p style="color:#e6dcf3;font-size:1.08rem">Birthday parties, holiday parties, corporate events, wedding festivities and more. Call the cafe or send a quick request and we'll get back to you.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcf33" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><a href="tel:+14238226477"><b>(423) 822-6477</b></a><br><span>Tap to call</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcf33" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>4001 St. Elmo Ave</b><br><span>Chattanooga, TN 37409 · next to the Incline</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcf33" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Mon – Sat 11am – 8pm</b><br><span>Closed Sunday</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcf33" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b style="font-size:.84rem">thepurpledaisypicniccafe@gmail.com</b></div></div>
+      </div>
+    </div>
+    <form id="req" onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--purple);font-size:1.4rem">Catering request</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(423) 555-0123"></label>
+      </div>
+      <div class="row2">
+        <label>Event type
+          <select><option>Birthday party</option><option>Holiday party</option><option>Corporate event</option><option>Wedding festivities</option><option>Private party at the cafe</option><option>Something else</option></select>
+        </label>
+        <label>Event date<input type="date"></label>
+      </div>
+      <label>Approx. guests<input inputmode="numeric" placeholder="e.g. 40"></label>
+      <label>What are you thinking?<textarea rows="4" placeholder="e.g. Pulled pork, Rainbow sandwiches and banana pudding"></textarea></label>
+      <button class="btn btn-purple" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© The Purple Daisy Picnic Cafe · St. Elmo, Chattanooga</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-daisy" href="tel:+14238226477">📞 Call the Purple Daisy: (423) 822-6477</a></div>
+</body>
+</html>
