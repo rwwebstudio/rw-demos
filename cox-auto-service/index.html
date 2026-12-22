@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cox Auto Service · Website concept by R.W Web Studio</title>
+<style>
+  :root{
+    --primary:#1c2533; --primary2:#2b3748; --accent:#c8102e; --accentSoft:#fde3e7;
+    --tint:#f5f3ef; --ink:#1b2029; --muted:#5d6573; --line:#e4e1db; --heroText:#cfd5df; --gold:#f2b84b; --r:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;overflow-x:hidden}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  .concept{background:#000;color:#cfd8e6;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:#3b82f6}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:1.2rem;color:var(--primary);line-height:1.1;min-width:0;letter-spacing:-.01em}
+  .logo small{display:block;font-weight:700;font-size:.64rem;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-top:3px}
+  .mark{width:42px;height:42px;flex:none}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a{text-decoration:none}nav a:hover{color:var(--accent)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+  .btn-main{background:var(--accent);color:#fff;box-shadow:0 8px 22px -10px var(--accent)}
+  .btn-main:hover{filter:brightness(1.08)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  .nav .btn{padding:10px 16px;font-size:.92rem;white-space:nowrap}
+  @media(max-width:860px){nav ul{display:none}}
+  .call-word{display:none}
+  @media(max-width:420px){.nav .btn .num{display:none}.call-word{display:inline}.logo{font-size:1.05rem}}
+
+  .hero{background:
+      repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 14px,transparent 14px 28px),
+      radial-gradient(800px 420px at 90% -10%,rgba(200,16,46,.45) 0%,transparent 60%),
+      linear-gradient(160deg,#121925 0%,#2b3748 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:76px;padding-bottom:96px;position:relative;z-index:1}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block;flex:none}
+  h1{font-size:clamp(2.2rem,5.2vw,3.8rem);line-height:1.05;margin:18px 0 18px;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{font-size:1.12rem;color:var(--heroText);max-width:34rem;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-card{background:#fff;color:var(--ink);border-radius:20px;padding:26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);border-top:6px solid var(--accent)}
+  .hero-card h3{margin:0 0 4px;font-size:1.2rem;color:var(--primary)}
+  .hero-card .sub{color:var(--muted);font-size:.92rem;margin:0 0 10px}
+  .hours{display:grid;gap:0}
+  .hours div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:.95rem}
+  .hours div b{color:var(--primary)}
+  .hours .closed{color:var(--muted)}
+  .since{display:flex;gap:12px;align-items:center;margin-top:14px;background:var(--tint);border-radius:12px;padding:12px 14px;font-size:.9rem;color:var(--muted)}
+  .since strong{font-size:1.5rem;color:var(--accent);line-height:1}
+  .deco{position:absolute;right:-70px;bottom:-90px;width:440px;height:440px;opacity:.09;z-index:0}
+  .edge{position:absolute;bottom:-1px;left:0;width:100%;height:46px;z-index:1}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:80px;gap:30px}}
+
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-6px;padding-bottom:10px}
+  .trust div{background:var(--tint);border-radius:var(--r);padding:16px;font-weight:700;color:var(--primary);display:flex;gap:10px;align-items:center;font-size:.93rem;line-height:1.3}
+  .trust svg{flex:none}
+  @media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+
+  section{padding:80px 0}
+  .eyebrow{color:var(--accent);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.12;margin:10px 0 14px;color:var(--primary);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:42rem;font-size:1.06rem}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.2s;background:#fff}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(0,0,0,.3);border-color:transparent}
+  .ico{width:50px;height:50px;border-radius:12px;background:var(--accentSoft);display:grid;place-items:center;margin-bottom:14px}
+  .card h3{margin:0 0 6px;color:var(--primary);font-size:1.12rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .card.feature{background:var(--primary);color:#fff;border-color:transparent}
+  .card.feature .ico{background:rgba(255,255,255,.12)}
+  .card.feature h3{color:#fff}.card.feature p{color:var(--heroText)}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .more{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+  .more span{background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:600;font-size:.9rem;color:var(--primary)}
+
+  .why{background:var(--tint)}
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .timeline{background:#fff;border-radius:22px;padding:30px;box-shadow:0 20px 50px -25px rgba(0,0,0,.3)}
+  .step{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+  .step:first-child{border-top:0;padding-top:0}
+  .step b.y{font-size:1.4rem;color:var(--accent);font-weight:900}
+  .step p{margin:0;color:var(--muted)}
+  .step p strong{color:var(--primary)}
+  .list{list-style:none;padding:0;margin:22px 0 0}
+  .list li{display:flex;gap:12px;padding:9px 0;font-weight:600}
+  .list svg{flex:none}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr;gap:36px}}
+
+  .jasper{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+  .jasper>div{border-radius:var(--r);padding:26px;border:1px solid var(--line)}
+  .jasper h3{margin:0 0 6px;color:var(--primary)}
+  .jasper p{margin:0;color:var(--muted)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-weight:800;border-radius:8px;padding:4px 10px;font-size:.8rem;margin-bottom:10px;letter-spacing:.04em}
+  @media(max-width:860px){.jasper{grid-template-columns:1fr}}
+
+  .reviews{display:grid;grid-template-columns:1fr;gap:20px;margin-top:30px;max-width:640px}
+  .rev{border-radius:var(--r);padding:26px;background:var(--tint);border-left:5px solid var(--accent)}
+  .rev p{font-size:1.05rem;margin:8px 0 12px}
+
+  .contact{background:linear-gradient(160deg,#121925,#2b3748);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .contact h2{color:#fff}
+  .info{margin-top:22px;display:grid;gap:12px}
+  .info>div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.07);border-radius:14px;padding:16px}
+  .info svg{flex:none}
+  .info span{color:var(--heroText);font-size:.95rem}
+  .info a{text-decoration:none}
+  .info b{word-break:break-word}
+  form{background:#fff;color:var(--ink);border-radius:20px;padding:28px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;width:100%;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:10px;font-weight:600}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  footer{background:#0d131c;color:#9aa3b2;padding:30px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Cox Auto Service by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Cox Auto Service website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg class="mark" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#1c2533"/><circle cx="21" cy="21" r="11" fill="none" stroke="#c8102e" stroke-width="3.4"/><circle cx="21" cy="21" r="4" fill="#f2b84b"/><path d="M21 6v5M21 31v5M6 21h5M31 21h5M10.4 10.4l3.5 3.5M28.1 28.1l3.5 3.5M10.4 31.6l3.5-3.5M28.1 13.9l3.5-3.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Cox Auto Service<small>Asheville · Since 1970</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#story">Our Family</a></li>
+      <li><a href="#jasper">Warranty</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-main" href="tel:+18282548661">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span class="num">(828) 254-8661</span><span class="call-word">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="10"><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="28"/></g><g stroke="#fff" stroke-width="10" stroke-linecap="round"><path d="M100 30v42M100 128v42M30 100h42M128 100h42"/></g></svg>
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i> Family-owned &amp; operated since 1970 · Patton Ave</span>
+      <h1>Honest auto repair in Asheville <em>since 1970.</em></h1>
+      <p class="lead">Expert service for foreign, domestic and classic vehicles. ASE certified technicians, straightforward repairs, and clear communication, from oil changes to major mechanical work.</p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="tel:+18282548661">Call (828) 254-8661</a>
+        <a class="btn btn-ghost" href="#contact">Request an appointment</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Shop hours</h3>
+      <p class="sub">1141 Patton Ave, Asheville, NC 28806</p>
+      <div class="hours">
+        <div><b>Tuesday – Friday</b><span>8:00 am – 6:30 pm</span></div>
+        <div><b>24-hour drop-off</b><span>Available</span></div>
+      </div>
+      <div class="since"><strong>55+</strong><span>years at the same Asheville address, with the same family behind the counter.</span></div>
+    </div>
+  </div>
+  <svg class="edge" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V20L1440 0v46Z" fill="#fff"/></svg>
+</section>
+
+<div class="wrap trust">
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg><span>Family-owned since 1970</span></div>
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg><span>ASE certified technicians</span></div>
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg><span>12-month / 12,000-mile warranty</span></div>
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14l-1.5-6.5A2 2 0 0 0 15.6 9H8.4a2 2 0 0 0-1.9 1.5Z"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></svg><span>Foreign, domestic &amp; classic</span></div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we fix</div>
+    <h2>Full-service auto repair &amp; preventive maintenance</h2>
+    <p class="intro">From a quick oil change to a full engine or transmission job, Cox Auto Service handles foreign and domestic vehicles, plus most classic and muscle cars.</p>
+    <div class="grid">
+      <div class="card feature">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg></div>
+        <h3>General Auto Repair</h3>
+        <p>Straightforward repairs without the corporate red tape, with shorter waits and clear communication.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="13" height="10" rx="1"/><path d="M8 8V5h5v3M17 11h3v4h-3M4 12H2"/></svg></div>
+        <h3>Engine Repair</h3>
+        <p>Diagnosis and repair, up to complete JASPER remanufactured engine installs.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M21 12h-3"/></svg></div>
+        <h3>Brake Repair</h3>
+        <p>Pads, rotors and brake system service to keep you stopping safely on mountain roads.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+        <h3>NC State Inspections</h3>
+        <p>Get your yearly North Carolina inspection done by a shop you already trust.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg></div>
+        <h3>Oil Changes &amp; Tune-Ups</h3>
+        <p>Routine preventive maintenance that keeps small problems from becoming big ones.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 13l3-4 3 3 4-5M8 21h8"/></svg></div>
+        <h3>Diagnostics</h3>
+        <p>Check engine light on? Computer diagnostics to track down what’s really going on.</p>
+      </div>
+    </div>
+    <div class="more">
+      <span>Transmissions</span><span>Alignments</span><span>Battery &amp; Electrical</span><span>Heating &amp; Air</span><span>Suspensions</span><span>Classic &amp; muscle cars</span>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="story">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Driven by family</div>
+      <h2>Trusted for generations</h2>
+      <p class="intro">Cox Auto Service has been family-owned since 1970 and has stayed at the same Patton Avenue address for more than 55 years. The business has passed from the founders to the next generation of the family.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Family-owned &amp; operated since 1970</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ASE certified technicians</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Full-service repair &amp; preventive maintenance</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Honest, efficient, and fairly priced service</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Handicap accessible · NFIB member</li>
+      </ul>
+    </div>
+    <div class="timeline">
+      <div class="step"><b class="y">1970</b><p><strong>Edward &amp; Dorothy Cox</strong> open the shop on March 13. Edward runs the repairs, Dorothy runs the office.</p></div>
+      <div class="step"><b class="y">2001</b><p><strong>Tammy &amp; Ray Tenpenny</strong> take over when Edward and Dorothy retire.</p></div>
+      <div class="step"><b class="y">Today</b><p><strong>Aaron</strong> oversees daily operations, still at 1141 Patton Ave.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="jasper" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="eyebrow">Peace of mind</div>
+    <h2>Repairs backed by a real warranty</h2>
+    <p class="intro">Cox Auto Service is a JASPER® installer for remanufactured engines, transmissions, differentials, and fuel &amp; air components.</p>
+    <div class="jasper">
+      <div><span class="badge">12 MO / 12K MI</span><h3>Shop warranty</h3><p>Our repairs carry a 12-month / 12,000-mile warranty.</p></div>
+      <div><span class="badge">3 YR / 100K MI</span><h3>JASPER® remanufactured parts</h3><p>JASPER engines, transmissions and driveline components carry a nationwide, transferable 3-year / 100,000-mile warranty.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:48px;padding-bottom:64px">
+  <div class="wrap">
+    <div class="eyebrow">Reviews</div>
+    <h2>What Asheville drivers say</h2>
+    <div class="reviews">
+      <div class="rev">
+        <div class="eyebrow" style="letter-spacing:.1em">On the live site</div>
+        <p>Your best Google reviews appear here, so new customers see your reputation right away.</p>
+        <b style="color:var(--muted)">Space reserved for real reviews</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:var(--gold)">Get in touch</div>
+      <h2>Bring it to Patton Ave</h2>
+      <p style="color:var(--heroText);font-size:1.06rem">Call the shop, drop your car off any time with our 24-hour drop-off, or send a request below.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2b84b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><a href="tel:+18282548661"><b>(828) 254-8661</b></a><br><span>Tap to call the shop</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2b84b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><a href="mailto:catlyn.coxauto1970@gmail.com"><b>catlyn.coxauto1970@gmail.com</b></a></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2b84b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><a href="https://www.google.com/maps/search/?api=1&amp;query=1141+Patton+Ave+Asheville+NC+28806" target="_blank" rel="noopener"><b>1141 Patton Ave, Asheville, NC 28806</b></a><br><span>Tap for directions</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2b84b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Tue – Fri: 8 am – 6:30 pm</b><br><span>24-hour drop-off available</span></div></div>
+      </div>
+    </div>
+    <form id="req" onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--primary);font-size:1.4rem">Request an appointment</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(828) 555-0123"></label>
+      </div>
+      <label>Vehicle<input placeholder="Year, make &amp; model"></label>
+      <label>What do you need?
+        <select><option>Diagnostics / check engine light</option><option>Brakes</option><option>Oil change or tune-up</option><option>NC state inspection</option><option>Engine or transmission</option><option>Something else</option></select>
+      </label>
+      <label>Tell us a little more<textarea rows="3" placeholder="e.g. Grinding noise when braking"></textarea></label>
+      <button class="btn btn-main" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Cox Auto Service of Asheville, Inc. · 1141 Patton Ave, Asheville, NC</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-main" href="tel:+18282548661">📞 Call the shop: (828) 254-8661</a></div>
+</body>
+</html>
