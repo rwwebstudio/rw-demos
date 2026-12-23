@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carroll's Automotive · Website concept by R.W Web Studio</title>
+<style>
+  :root{
+    --olive:#3d4a2a; --olive2:#56653b; --dark:#1f2616; --sand:#d9b35b; --sandSoft:#f6edd5;
+    --tint:#f5f4ee; --ink:#1d2117; --muted:#5f6656; --line:#e3e2d8; --heroText:#d6dcc8; --r:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;overflow-x:hidden}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  .concept{background:#000;color:#d4d4d4;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:1.18rem;color:var(--olive);line-height:1.1;min-width:0;letter-spacing:-.01em}
+  .logo small{display:block;font-weight:700;font-size:.62rem;letter-spacing:.18em;color:#8a6d23;text-transform:uppercase;margin-top:3px}
+  .mark{width:42px;height:42px;flex:none}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a{text-decoration:none}nav a:hover{color:var(--olive2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+  .btn-main{background:var(--sand);color:var(--dark);box-shadow:0 8px 22px -10px rgba(217,179,91,.9)}
+  .btn-main:hover{filter:brightness(1.06)}
+  .btn-olive{background:var(--olive);color:#fff}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  .nav .btn{padding:10px 16px;font-size:.92rem;white-space:nowrap}
+  @media(max-width:860px){nav ul{display:none}}
+  .call-word{display:none}
+  @media(max-width:420px){.nav .btn .num{display:none}.call-word{display:inline}.logo{font-size:1.02rem}}
+
+  .hero{background:
+      repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0 12px,transparent 12px 24px),
+      radial-gradient(760px 420px at 92% -10%,rgba(217,179,91,.32) 0%,transparent 60%),
+      linear-gradient(160deg,#1f2616 0%,#3d4a2a 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:76px;padding-bottom:96px;position:relative;z-index:1}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill svg{flex:none}
+  h1{font-size:clamp(2.2rem,5.2vw,3.8rem);line-height:1.05;margin:18px 0 18px;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--sand)}
+  .hero p.lead{font-size:1.12rem;color:var(--heroText);max-width:34rem;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-card{background:#fff;color:var(--ink);border-radius:20px;padding:26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);border-top:6px solid var(--sand)}
+  .hero-card h3{margin:0 0 4px;font-size:1.2rem;color:var(--olive)}
+  .hero-card .sub{color:var(--muted);font-size:.92rem;margin:0 0 10px}
+  .hours div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:.95rem}
+  .hours div b{color:var(--olive)}
+  .hours .closed{color:var(--muted)}
+  .since{display:flex;gap:12px;align-items:center;margin-top:14px;background:var(--tint);border-radius:12px;padding:12px 14px;font-size:.9rem;color:var(--muted)}
+  .since strong{font-size:1.5rem;color:var(--olive2);line-height:1}
+  .deco{position:absolute;right:-60px;bottom:-80px;width:420px;height:420px;opacity:.08;z-index:0}
+  .edge{position:absolute;bottom:-1px;left:0;width:100%;height:46px;z-index:1}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:80px;gap:30px}}
+
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-6px;padding-bottom:10px}
+  .trust div{background:var(--tint);border-radius:var(--r);padding:16px;font-weight:700;color:var(--olive);display:flex;gap:10px;align-items:center;font-size:.93rem;line-height:1.3}
+  .trust svg{flex:none}
+  @media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+
+  section{padding:80px 0}
+  .eyebrow{color:#8a6d23;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.12;margin:10px 0 14px;color:var(--olive);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:42rem;font-size:1.06rem}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.2s;background:#fff}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(0,0,0,.3);border-color:transparent}
+  .ico{width:50px;height:50px;border-radius:12px;background:var(--sandSoft);display:grid;place-items:center;margin-bottom:14px}
+  .card h3{margin:0 0 6px;color:var(--olive);font-size:1.12rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .card.feature{background:var(--olive);color:#fff;border-color:transparent}
+  .card.feature .ico{background:rgba(255,255,255,.12)}
+  .card.feature h3{color:#fff}.card.feature p{color:var(--heroText)}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .more{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+  .more span{background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:600;font-size:.9rem;color:var(--olive)}
+
+  .why{background:var(--tint)}
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .panel{background:#fff;border-radius:22px;padding:30px;box-shadow:0 20px 50px -25px rgba(0,0,0,.3)}
+  .step{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+  .step:first-child{border-top:0;padding-top:0}
+  .step b.y{font-size:1.4rem;color:var(--olive2);font-weight:900}
+  .step p{margin:0;color:var(--muted)}
+  .step p strong{color:var(--olive)}
+  .list{list-style:none;padding:0;margin:22px 0 0}
+  .list li{display:flex;gap:12px;padding:9px 0;font-weight:600}
+  .list svg{flex:none}
+  blockquote{margin:22px 0 0;padding:16px 20px;border-left:4px solid var(--sand);background:#fff;border-radius:0 12px 12px 0;color:var(--muted);font-style:italic}
+  blockquote cite{display:block;font-style:normal;font-weight:700;color:var(--olive);margin-top:6px;font-size:.9rem}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr;gap:36px}}
+
+  .find{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px;align-items:stretch}
+  .map{border-radius:var(--r);background:var(--tint);border:1px solid var(--line);padding:10px}
+  .map svg{width:100%;height:auto;display:block}
+  .dirs{border-radius:var(--r);border:1px solid var(--line);padding:26px}
+  .dirs h3{margin:0 0 10px;color:var(--olive)}
+  .dirs ol{margin:0;padding-left:20px;color:var(--muted)}
+  .dirs li{margin:8px 0}
+  .dirs .tip{margin-top:14px;background:var(--sandSoft);border-radius:10px;padding:12px 14px;font-weight:600;color:#6b531a;font-size:.93rem}
+  @media(max-width:860px){.find{grid-template-columns:1fr}}
+
+  .contact{background:linear-gradient(160deg,#1f2616,#3d4a2a);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .contact h2{color:#fff}
+  .info{margin-top:22px;display:grid;gap:12px}
+  .info>div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.07);border-radius:14px;padding:16px}
+  .info svg{flex:none}
+  .info span{color:var(--heroText);font-size:.95rem}
+  .info a{text-decoration:none}
+  .info b{word-break:break-word}
+  form{background:#fff;color:var(--ink);border-radius:20px;padding:28px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;width:100%;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--olive2)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#eef6e4;color:#3d5a1a;padding:12px 14px;border-radius:10px;font-weight:600}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  footer{background:#141a0e;color:#a3aa96;padding:30px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Carroll's Automotive by <b>R.W Web Studio</b>. This is a preview, not the official Carroll's Automotive website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg class="mark" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#3d4a2a"/><path d="M21 7l3.3 6.8 7.4 1-5.4 5.2 1.3 7.4L21 23.9l-6.6 3.5 1.3-7.4-5.4-5.2 7.4-1Z" fill="#d9b35b"/><path d="M11 32h20" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Carroll's Automotive<small>Veteran Owned · Bristol</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#find">Find Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-olive" href="tel:+14239672600">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span class="num">(423) 967-2600</span><span class="call-word">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="10"><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="28"/></g><g stroke="#fff" stroke-width="10" stroke-linecap="round"><path d="M100 30v42M100 128v42M30 100h42M128 100h42"/></g></svg>
+  <div class="wrap">
+    <div>
+      <span class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d9b35b" aria-hidden="true"><path d="M12 2l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 16.9 6.1 20l1.2-6.5L2.5 8.9 9.1 8Z"/></svg> Veteran owned &amp; operated · Broad Street, Bristol</span>
+      <h1>Automotive repair in Bristol, <em>done right.</em></h1>
+      <p class="lead">A full-service, family-style shop with over 15 years of experience. From A/C and brakes to differentials, lift kits and welding, Carroll's Automotive takes pride in the craftsmanship of every job.</p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="tel:+14239672600">Call (423) 967-2600</a>
+        <a class="btn btn-ghost" href="#contact">Request a quote</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Shop hours</h3>
+      <p class="sub">949 Broad Street, Bristol, TN 37620</p>
+      <div class="hours">
+        <div><b>Monday – Friday</b><span>8:00 am – 5:00 pm</span></div>
+        <div><b>Saturday – Sunday</b><span class="closed">Closed</span></div>
+      </div>
+      <div class="since"><strong>15+</strong><span>years servicing cars. Flexible pick-up and drop-off, so we're always open for you.</span></div>
+    </div>
+  </div>
+  <svg class="edge" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V20L1440 0v46Z" fill="#fff"/></svg>
+</section>
+
+<div class="wrap trust">
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg><span>Veteran owned &amp; operated</span></div>
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg><span>Over 15 years experience</span></div>
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><span>Professionally qualified</span></div>
+  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg><span>Family-style shop</span></div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we fix</div>
+    <h2>Full-service repair, from diagnostics to fabrication</h2>
+    <p class="intro">Call for appointments and quotes. Carroll's handles everyday repairs and the bigger jobs a lot of shops send away.</p>
+    <div class="grid">
+      <div class="card feature">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg></div>
+        <h3>Heating &amp; A/C Repairs</h3>
+        <p>Heater cores, condensers, compressors and EVAP diagnostics.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="13" height="10" rx="1"/><path d="M8 8V5h5v3M17 11h3v4h-3M4 12H2"/></svg></div>
+        <h3>Engine Diagnostics &amp; Repairs</h3>
+        <p>Tracking down the problem and fixing it properly.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></div>
+        <h3>Electrical Diagnosis &amp; Repairs</h3>
+        <p>Wiring, charging and electrical faults diagnosed and repaired.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M21 12h-3"/></svg></div>
+        <h3>Brake Services</h3>
+        <p>For both OEM and performance applications.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14l-1.5-6.5A2 2 0 0 0 15.6 9H8.4a2 2 0 0 0-1.9 1.5Z"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/><path d="M12 5v4"/></svg></div>
+        <h3>Lift Kits &amp; Aftermarket</h3>
+        <p>Lift kit installation and aftermarket part installs.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 6-6M14 4l6 6-7 7-6-6Z"/><path d="M17 3l1-1M21 7l1-1"/></svg></div>
+        <h3>Welding &amp; Fabrication</h3>
+        <p>Small welding and fabrication jobs done in-house.</p>
+      </div>
+    </div>
+    <div class="more">
+      <span>Differential rebuilds</span><span>Steering &amp; suspension</span><span>Transmission &amp; driveline</span><span>Unbeatable prices</span>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Veteran owned</div>
+      <h2>A mechanic's whole life, in one shop</h2>
+      <p class="intro">Carroll's Automotive is veteran owned and operated. The owner has worked as a mechanic in the military for over 14 years and takes real pride in the craftsmanship, going above and beyond for every customer in a family-style shop.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Over 15 years of experience servicing cars</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Flexible pick-up and drop-off</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#56653b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Unbeatable prices, quotes by phone</li>
+      </ul>
+      <blockquote>“Success is not final, failure is not fatal: it is the courage to continue that counts.”<cite>Winston S. Churchill, the shop's motto</cite></blockquote>
+    </div>
+    <div class="panel">
+      <div class="step"><b class="y">14</b><p><strong>First engine rebuilt</strong> at age 14.</p></div>
+      <div class="step"><b class="y">16</b><p><strong>First automatic transmission</strong> rebuilt at 16.</p></div>
+      <div class="step"><b class="y">14+</b><p><strong>Years as a military mechanic</strong>, building the know-how to fix almost every problem.</p></div>
+      <div class="step"><b class="y">15+</b><p><strong>Years servicing cars</strong>, now at 949 Broad Street in Bristol.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="find" style="padding-bottom:64px">
+  <div class="wrap">
+    <div class="eyebrow">Find the shop</div>
+    <h2>Right behind Cootie Browns</h2>
+    <p class="intro">We're tucked off an alley behind Cootie Browns on the Volunteer Parkway, so here's exactly how to get here.</p>
+    <div class="find">
+      <div class="map">
+        <svg viewBox="0 0 400 260" role="img" aria-label="Simple map showing the alley off 10th Street">
+          <rect width="400" height="260" rx="12" fill="#eceadf"/>
+          <rect x="0" y="40" width="400" height="26" fill="#fff"/><text x="12" y="58" font-size="13" font-weight="700" fill="#5f6656" font-family="Segoe UI,Arial">Broad Street</text>
+          <rect x="0" y="200" width="400" height="26" fill="#fff"/><text x="12" y="218" font-size="13" font-weight="700" fill="#5f6656" font-family="Segoe UI,Arial">State Street</text>
+          <rect x="210" y="40" width="24" height="186" fill="#fff"/><text x="242" y="140" font-size="13" font-weight="700" fill="#5f6656" font-family="Segoe UI,Arial">10th St</text>
+          <rect x="130" y="118" width="80" height="12" fill="#d9d4bf"/><text x="120" y="112" font-size="11" fill="#6b531a" font-family="Segoe UI,Arial">alley</text>
+          <circle cx="150" cy="124" r="13" fill="#3d4a2a"/><path d="M150 117l2 4 4.5.6-3.3 3.1.8 4.5-4-2.1-4 2.1.8-4.5-3.3-3.1 4.5-.6Z" fill="#d9b35b"/>
+          <path d="M222 70v40" stroke="#d9b35b" stroke-width="3" stroke-dasharray="6 5"/>
+        </svg>
+      </div>
+      <div class="dirs">
+        <h3>Directions</h3>
+        <ol>
+          <li><b>From Broad Street:</b> turn right onto 10th Street, then look for the small alley on your right.</li>
+          <li><b>From State Street:</b> turn onto 10th Street next to Bill Gatton Chevrolet, then turn left onto the alley before the old abandoned church.</li>
+        </ol>
+        <div class="tip">If you reach the stop sign, you've gone too far.</div>
+        <a class="btn btn-olive" style="margin-top:16px" href="https://www.google.com/maps/search/?api=1&amp;query=949+Broad+Street+Bristol+TN+37620" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:var(--sand)">Get in touch</div>
+      <h2>Call for an appointment or a quote</h2>
+      <p style="color:var(--heroText);font-size:1.06rem">Tell us what your vehicle is doing and we'll get back to you. Or just give the shop a call.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9b35b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><a href="tel:+14239672600"><b>(423) 967-2600</b></a><br><span>Tap to call the shop</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9b35b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><a href="mailto:Armymechcarroll@gmail.com"><b>Armymechcarroll@gmail.com</b></a></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9b35b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><a href="https://www.google.com/maps/search/?api=1&amp;query=949+Broad+Street+Bristol+TN+37620" target="_blank" rel="noopener"><b>949 Broad Street, Bristol, TN 37620</b></a><br><span>Behind Cootie Browns, off 10th Street</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9b35b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Mon – Fri: 8 am – 5 pm</b><br><span>Flexible pick-up and drop-off</span></div></div>
+      </div>
+    </div>
+    <form id="req" onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--olive);font-size:1.4rem">Request a quote</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(423) 555-0123"></label>
+      </div>
+      <label>Vehicle<input placeholder="Year, make &amp; model"></label>
+      <label>What do you need?
+        <select><option>Heating or A/C</option><option>Engine diagnostics</option><option>Electrical</option><option>Brakes</option><option>Steering or suspension</option><option>Differential or driveline</option><option>Lift kit / aftermarket install</option><option>Welding or fabrication</option><option>Something else</option></select>
+      </label>
+      <label>Tell us a little more<textarea rows="3" placeholder="e.g. A/C blowing warm air"></textarea></label>
+      <button class="btn btn-main" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Carroll's Automotive Repair Services · 949 Broad Street, Bristol, TN 37620</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-main" href="tel:+14239672600">📞 Call the shop: (423) 967-2600</a></div>
+</body>
+</html>
