@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Washer Bro's Pressure Washing · Website concept by R.W Web Studio</title>
+<style>
+  :root{--deep:#06243f;--deep2:#0b3a63;--aqua:#18b6e0;--aqua2:#e3f6fc;--sun:#ffc93c;--ink:#12212f;--muted:#566676;--line:#dfe8ef;--r:18px}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  .concept{background:#000;color:#cfd8e6;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:var(--aqua)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.2rem;color:var(--deep)}
+  .logo small{display:block;font-weight:700;font-size:.64rem;letter-spacing:.18em;color:var(--aqua);text-transform:uppercase}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a{text-decoration:none}nav a:hover{color:var(--aqua)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+  .btn-aqua{background:var(--aqua);color:#fff;box-shadow:0 8px 22px -8px rgba(24,182,224,.7)}
+  .btn-sun{background:var(--sun);color:var(--deep)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  @media(max-width:860px){nav ul{display:none}.nav .btn{padding:10px 14px;font-size:.9rem}}
+
+  .hero{background:radial-gradient(1000px 500px at 85% -10%,#18b6e0 0%,transparent 60%),linear-gradient(160deg,var(--deep),var(--deep2));color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:80px;padding-bottom:110px}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:inline-block}
+  h1{font-size:clamp(2.4rem,5.2vw,4rem);line-height:1.05;margin:18px 0;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--aqua)}
+  .lead{font-size:1.15rem;color:#c8dcec;max-width:34rem;margin:0 0 30px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-card{background:#fff;color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+  .hero-card h3{margin:0 0 4px;font-size:1.2rem}
+  .hero-card .sub{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+  .promise{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .promise svg{flex:none;margin-top:2px}
+  .promise b{display:block}
+  .promise span{color:var(--muted);font-size:.9rem}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:70px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:52px;padding-bottom:90px}}
+
+  section{padding:84px 0}
+  .eyebrow{color:var(--aqua);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;margin:10px 0 14px;color:var(--deep);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:40rem;font-size:1.08rem}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#fff;transition:.2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(6,36,63,.35)}
+  .ico{width:46px;height:46px;border-radius:12px;background:var(--aqua2);display:grid;place-items:center;margin-bottom:12px}
+  .card h3{margin:0;color:var(--deep);font-size:1.05rem}
+  .card.feature{background:var(--deep);border-color:transparent}
+  .card.feature h3{color:#fff}
+  @media(max-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:640px){.grid{grid-template-columns:1fr 1fr}}
+
+  .why{background:var(--aqua2)}
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .big-quote{background:#fff;border-radius:24px;padding:40px;box-shadow:0 20px 50px -25px rgba(6,36,63,.3)}
+  .big-quote .mark{font-size:5rem;line-height:.6;color:var(--aqua);font-family:Georgia,serif}
+  .big-quote p{font-size:1.5rem;font-weight:700;color:var(--deep);margin:10px 0 0;line-height:1.3}
+  .list{list-style:none;padding:0;margin:24px 0 0}
+  .list li{display:flex;gap:12px;padding:9px 0;font-weight:600}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr;gap:32px}}
+
+  .counties{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .counties span{background:#fff;border:1.5px solid var(--line);padding:9px 16px;border-radius:999px;font-weight:700;color:var(--deep)}
+  .counties span.home{background:var(--deep);color:#fff;border-color:var(--deep)}
+
+  .contact{background:linear-gradient(160deg,var(--deep),var(--deep2));color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .contact h2{color:#fff}
+  .info{margin-top:24px;display:grid;gap:14px}
+  .info>div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:14px;padding:16px}
+  .info span{color:#c8dcec;font-size:.95rem}
+  .info a{text-decoration:none}
+  form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--aqua)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:12px;font-weight:600}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  footer{background:#03182b;color:#8fa4bb;padding:34px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:70px}}
+  .nav .btn{white-space:nowrap}
+  @media(min-width:481px){.nav .btn .lbl{display:none}}
+  @media(max-width:480px){.nav .btn .num{display:none}.logo{font-size:1.05rem}}
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for Washer Bro's Pressure Washing by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Washer Bro's Pressure Washing website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="#06243f"/>
+        <path d="M8 24h12l4-4h8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        <path d="M32 20l-6-6M32 20l-5 0M32 20l-6 5" stroke="#18b6e0" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="12" cy="13" r="2" fill="#ffc93c"/>
+      </svg>
+      <span>Washer Bro's<small>Pressure Washing · Anderson SC</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">The Bros</a></li>
+      <li><a href="#area">Service Area</a></li>
+      <li><a href="#contact">Free Quote</a></li>
+    </ul></nav>
+    <a class="btn btn-aqua" href="tel:+18645598705">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span class="num">(864) 559-8705</span><span class="lbl">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i> Brother-owned in Anderson, SC</span>
+      <h1>Always reliable. <em>Always professional.</em></h1>
+      <p class="lead">House washing, roof washing, driveways, decks and more across 10 Upstate counties. Brothers Ivan and Andrey bring the clean back to your home or business.</p>
+      <div class="cta-row">
+        <a class="btn btn-sun" href="#contact">Get a free quote</a>
+        <a class="btn btn-ghost" href="tel:+18645598705">Call (864) 559-8705</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>The Washer Bro's promise</h3>
+      <p class="sub">Simple reasons Upstate homeowners call us.</p>
+      <div class="promise">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>Warranty on our work</b><span>Your satisfaction is guaranteed.</span></div>
+      </div>
+      <div class="promise">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>Family run</b><span>Founded by brothers Ivan and Andrey.</span></div>
+      </div>
+      <div class="promise">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>Roof to trash cans</b><span>12 services, one call.</span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 30 480 30 720 0s480-30 720 0v30H0Z" fill="#fff"/></svg>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we clean</div>
+    <h2>Pressure &amp; soft washing for every surface</h2>
+    <p class="intro">Residential and commercial cleaning that brings siding, roofs, concrete and more back to life.</p>
+    <div class="grid">
+      <div class="card feature"><div class="ico" style="background:rgba(255,255,255,.12)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11 12 4l9 7v9H3z"/></svg></div><h3>House Washing</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M2 12 12 4l10 8"/><path d="M5 10v2M9 7v2M15 7v2M19 10v2"/></svg></div><h3>Roof Washing</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M12 4v16M4 12h16"/></svg></div><h3>Window Cleaning</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M3 7h18l-2 4H5z"/><path d="M12 11v9"/></svg></div><h3>Gutter Cleaning</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M4 20 8 4h8l4 16z"/><path d="M12 6v3M12 12v3M12 18v2"/></svg></div><h3>Driveways</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M3 18h18M3 14h18M6 14v4M12 14v4M18 14v4"/></svg></div><h3>Sidewalks</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><rect x="3" y="8" width="18" height="10"/><path d="M3 13h18M9 8v10M15 8v10"/></svg></div><h3>Concrete Patios</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M3 10h18M3 14h18M5 10v8M19 10v8"/></svg></div><h3>Vinyl Decks</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M2 16c2 1.5 4 1.5 5 0s3-1.5 5 0 4 1.5 5 0 3-1.5 5 0M7 14V5a2 2 0 0 1 4 0M13 14V5a2 2 0 0 1 4 0"/></svg></div><h3>Swimming Pools</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M4 18 7 8h10l3 10z"/><path d="M8.5 13h7M6 4l1 2M12 2v3M18 4l-1 2"/></svg></div><h3>Solar Panels</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M3 12h18M6 12v8M18 12v8M2 20c2 1 4 1 5 0s3-1 5 0 4 1 5 0 3-1 5 0"/></svg></div><h3>Boat Docks</h3></div>
+      <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M5 7h14l-1.5 13h-11z"/><path d="M3 7h18M9 4h6"/></svg></div><h3>Trash Cans</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Meet the bros</div>
+      <h2>Two brothers, one standard: clean.</h2>
+      <p class="intro">Washer Bro's Pressure Washing LLC was founded by brothers Ivan and Andrey. Based in Anderson, they serve homeowners and businesses across Upstate South Carolina.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Warranty on our work</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Residential &amp; commercial</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>10 Upstate counties served</li>
+      </ul>
+    </div>
+    <div class="big-quote">
+      <div class="mark">“</div>
+      <p>We provide a warranty on our work. Your satisfaction is guaranteed.</p>
+      <div style="margin-top:18px;color:var(--muted);font-weight:600">Ivan &amp; Andrey, Washer Bro's</div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="eyebrow">Service area</div>
+    <h2>Proudly serving Upstate South Carolina</h2>
+    <p class="intro">Based in Anderson and covering these counties:</p>
+    <div class="counties">
+      <span class="home">Anderson</span><span>Greenville</span><span>Spartanburg</span><span>Pickens</span><span>Oconee</span><span>Greenwood</span><span>Laurens</span><span>Cherokee</span><span>Union</span><span>Abbeville</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:var(--sun)">Free quote</div>
+      <h2>Ready for a cleaner home?</h2>
+      <p style="color:#c8dcec;font-size:1.08rem">Call us, or tell us what needs washing and we'll get back to you with a quote.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><a href="tel:+18645598705"><b>(864) 559-8705</b></a><br><span>Tap to call</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Anderson, SC 29621</b><br><span>Serving 10 Upstate counties</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18b6e0" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><a href="mailto:info@washerbrospressurewashing.com" style="word-break:break-all"><b>info@washerbrospressurewashing.com</b></a></div></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--deep);font-size:1.4rem">Request a free quote</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(864) 555-0123"></label>
+      </div>
+      <div class="row2">
+        <label>Service
+          <select><option>House washing</option><option>Roof washing</option><option>Window cleaning</option><option>Gutter cleaning</option><option>Driveway / sidewalk</option><option>Patio / deck</option><option>Pool / dock</option><option>Solar panels</option><option>Trash cans</option><option>Something else</option></select>
+        </label>
+        <label>County
+          <select><option>Anderson</option><option>Greenville</option><option>Spartanburg</option><option>Pickens</option><option>Oconee</option><option>Greenwood</option><option>Laurens</option><option>Cherokee</option><option>Union</option><option>Abbeville</option></select>
+        </label>
+      </div>
+      <label>Details<textarea rows="3" placeholder="e.g. Two-story vinyl house plus the driveway"></textarea></label>
+      <button class="btn btn-aqua" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Washer Bro's Pressure Washing LLC · Anderson, SC</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-aqua" href="tel:+18645598705">📞 Call Washer Bro's: (864) 559-8705</a></div>
+</body>
+</html>

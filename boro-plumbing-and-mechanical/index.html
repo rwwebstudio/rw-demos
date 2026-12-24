@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Boro Plumbing &amp; Mechanical · Website concept by R.W Web Studio</title>
+<style>
+  :root{--navy:#0b2340;--navy2:#143a63;--blue:#1d6fd1;--aqua:#22b8cf;--sky:#e9f5fb;--ink:#1a2433;--muted:#5a6677;--line:#e2e8ef;--r:18px}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:inherit}.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  .concept{background:#000;color:#cfd8e6;font-size:.82rem;text-align:center;padding:9px 16px}.concept b{color:#fff}.concept span{color:#22b8cf}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.15rem;color:var(--navy);line-height:1.1}
+  .logo small{display:block;font-weight:700;font-size:.66rem;letter-spacing:.16em;color:var(--blue);text-transform:uppercase;margin-top:3px}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}nav a{text-decoration:none}nav a:hover{color:var(--blue)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+  .btn-main{background:var(--blue);color:#fff;box-shadow:0 8px 22px -8px rgba(29,111,209,.7)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  @media(max-width:860px){nav ul{display:none}.nav .btn{padding:10px 14px;font-size:.9rem}.nav .btn{white-space:nowrap;flex:none}.logo{min-width:0}}
+  .hero{background:radial-gradient(900px 480px at 90% -10%,#22b8cf55 0%,transparent 60%),linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:80px;padding-bottom:110px}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;display:inline-block}
+  h1{font-size:clamp(2.3rem,5.2vw,3.9rem);line-height:1.06;margin:18px 0;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--aqua)}
+  .lead{font-size:1.12rem;color:#c9d6ea;max-width:34rem;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-card{background:#fff;color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+  .hero-card h3{margin:0 0 4px;font-size:1.2rem}.hero-card .sub{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+  .promise{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}.promise svg{flex:none;margin-top:2px}.promise b{display:block}.promise span{color:var(--muted);font-size:.9rem}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:70px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:52px}}
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-10px;padding-bottom:20px}
+  .trust div{background:var(--sky);border-radius:var(--r);padding:18px;font-weight:700;color:var(--navy);font-size:.95rem}
+  @media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+  section{padding:80px 0}
+  .eyebrow{color:var(--blue);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1.12;margin:10px 0 14px;color:var(--navy);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:40rem;font-size:1.06rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:#fff;transition:.2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(11,35,64,.35)}
+  .ico{width:52px;height:52px;border-radius:14px;background:var(--sky);display:grid;place-items:center;margin-bottom:16px}
+  .card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.96rem}
+  .card.feature{background:var(--navy);color:#fff;border-color:var(--navy)}.card.feature h3{color:#fff}.card.feature p{color:#c9d6ea}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .why{background:var(--sky)}.why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .big-quote{background:#fff;border-radius:24px;padding:40px;box-shadow:0 20px 50px -25px rgba(11,35,64,.3)}
+  .big-quote .mark{font-size:5rem;line-height:.6;color:var(--aqua);font-family:Georgia,serif}
+  .big-quote p{font-size:1.5rem;font-weight:700;color:var(--navy);margin:10px 0 0;line-height:1.3}
+  .list{list-style:none;padding:0;margin:24px 0 0}.list li{display:flex;gap:12px;padding:9px 0;font-weight:600}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr}}
+  .contact{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}.contact h2{color:#fff}
+  .info{margin-top:24px;display:grid;gap:14px}
+  .info>div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.07);border-radius:14px;padding:16px}
+  .info span{color:#c9d6ea;font-size:.95rem}.info a{text-decoration:none}
+  form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:12px;font-weight:600}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+  footer{background:#061629;color:#8fa0bb;padding:34px 0;font-size:.9rem}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Website concept</b> made for Boro Plumbing &amp; Mechanical by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official Boro Plumbing &amp; Mechanical website.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b2340"/><path d="M20 7c-4.5 6.6-9 11.3-9 16.4C11 28.6 15 32 20 32s9-3.4 9-8.6C29 18.3 24.5 13.6 20 7Z" fill="#22b8cf"/><path d="M16.3 24c0 2.3 1.6 4 3.7 4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
+      <span>Boro Plumbing<small>&amp; Mechanical · Murfreesboro</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-main" href="tel:+16157139683">615-713-9683</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i> Family owned &amp; operated in Murfreesboro, TN</span>
+      <h1>Clean water. Hot showers. <em>Honest plumbing.</em></h1>
+      <p class="lead">Whole-house water filtration, reverse osmosis, water heaters and fixture repair from a licensed Murfreesboro plumber with 20+ years of experience.</p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="tel:+16157139683">Call 615-713-9683</a>
+        <a class="btn btn-ghost" href="sms:+16157139683">Text us</a>
+        <a class="btn btn-ghost" href="#contact">Request a quote</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Dedicated to honesty, excellence and service</h3>
+      <p class="sub">What you get when you call Boro.</p>
+      <div class="promise"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><div><b>Licensed plumber</b><span>Tennessee license #003799.</span></div></div>
+      <div class="promise"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><div><b>20+ years of experience</b><span>Backed by a quality guarantee.</span></div></div>
+      <div class="promise"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><div><b>Text-friendly</b><span>Send a text and get a reply within minutes.</span></div></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 30 480 30 720 0s480-30 720 0v30H0Z" fill="#fff"/></svg>
+</section>
+
+<div class="wrap trust">
+  <div>💧 Water filtration specialist</div>
+  <div>🔥 Tank &amp; tankless heaters</div>
+  <div>🪪 TN license #003799</div>
+  <div>🏠 Family owned in Murfreesboro</div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Plumbing services for Murfreesboro homes</h2>
+    <p class="intro">Boro Plumbing &amp; Mechanical focuses on the things that matter most every day: the water you drink, the hot water you rely on, and fixtures that don't leak.</p>
+    <div class="grid">
+      <div class="card feature">
+        <div class="ico" style="background:rgba(255,255,255,.12)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2.7C9 7 6 10.2 6 13.8 6 17.2 8.7 20 12 20s6-2.8 6-6.2C18 10.2 15 7 12 2.7Z"/><path d="M9 14h6"/></svg></div>
+        <h3>Water Filtration Systems</h3>
+        <p>Whole-house water filtration and reverse osmosis installation. This is our specialty.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M12 14c-1.3 0-2-1-2-2 0-1.5 2-3.5 2-3.5s2 2 2 3.5c0 1-.7 2-2 2Z"/></svg></div>
+        <h3>Water Heater Repair &amp; Installation</h3>
+        <p>Repair or replacement of conventional tank water heaters, so the hot water keeps flowing.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 10h8M8 14h5"/></svg></div>
+        <h3>Tankless Water Heaters</h3>
+        <p>Tankless water heater installation for endless hot water and a smaller footprint.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2"><path d="M5 9h9a4 4 0 0 1 4 4v1"/><path d="M5 6v6"/><path d="M18 17v.5M16 20v.5M20 20v.5"/></svg></div>
+        <h3>Fixture Repair, Replace &amp; Install</h3>
+        <p>Faucets, showers and other fixtures. Even a slow leak can waste up to 20 gallons of water a day.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg></div>
+        <h3>Reverse Osmosis</h3>
+        <p>Reverse osmosis system installation for cleaner drinking water at the tap.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></div>
+        <h3>Quotes by Text</h3>
+        <p>Text 615-713-9683 about your plumbing problem and we'll reply in a few minutes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">About Boro</div>
+      <h2>Family owned and operated in Murfreesboro</h2>
+      <p class="intro">Boro Plumbing &amp; Mechanical, LLC is a local, family-run plumbing company. We keep it simple: do honest work, do it right, and stand behind it.</p>
+      <ul class="list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Licensed: TN 003799</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>20+ years of experience with a quality guarantee</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d6fd1" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Whole-house filtration &amp; RO specialist</li>
+      </ul>
+    </div>
+    <div class="big-quote">
+      <div class="mark">“</div>
+      <p>Dedicated to honesty, excellence and service.</p>
+      <div style="margin-top:18px;color:var(--muted);font-weight:600">The Boro Plumbing promise</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:#7fd6e4">Get in touch</div>
+      <h2>Call, text or send a request</h2>
+      <p style="color:#c9d6ea;font-size:1.06rem">Tell us what's going on and we'll get back to you with a quote.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22b8cf" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><a href="tel:+16157139683"><b>615-713-9683</b></a><br><span>Call or text</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22b8cf" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><a href="mailto:BoroplumbingLLC@gmail.com"><b>BoroplumbingLLC@gmail.com</b></a><br><span>The link and the address now match</span></div></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22b8cf" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Murfreesboro, Tennessee</b><br><span>Mailing: P.O. Box 11722, Murfreesboro, TN 37129</span></div></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--navy);font-size:1.4rem">Request a quote</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(615) 555-0123"></label>
+      </div>
+      <label>What do you need?
+        <select><option>Whole-house water filtration</option><option>Reverse osmosis system</option><option>Water heater repair / replacement</option><option>Tankless water heater</option><option>Fixture repair or install</option><option>Something else</option></select>
+      </label>
+      <label>Tell us a little more<textarea rows="4" placeholder="e.g. Water heater is 12 years old and leaking at the base"></textarea></label>
+      <button class="btn btn-main" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Boro Plumbing &amp; Mechanical, LLC · Murfreesboro, Tennessee</span><span>Concept design by R.W Web Studio</span></div></footer>
+<div class="callbar"><a class="btn btn-main" href="tel:+16157139683">📞 Call Boro Plumbing: 615-713-9683</a></div>
+</body>
+</html>

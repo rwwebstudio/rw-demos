@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>JP Landscape LLC · Website concept by R.W Web Studio</title>
+<style>
+  :root{--dark:#16351f;--dark2:#245130;--accent:#7cb342;--accent2:#4f8a26;--soft:#eef6e8;--ink:#1b2433;--muted:#5b6678;--line:#e3e8ef;--r:18px}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  h1,h2,h3,.logo{font-family:inherit}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  .concept{background:#000;color:#cfd8e6;font-size:.82rem;text-align:center;padding:9px 16px}
+  .concept b{color:#fff}.concept span{color:#3b82f6}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.2rem;color:var(--dark);min-width:0}
+  .logo small{display:block;font-weight:600;font-size:.68rem;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;font-family:system-ui,sans-serif}
+  .mark{width:40px;height:40px;flex:none}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a{text-decoration:none}nav a:hover{color:var(--accent)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;white-space:nowrap}
+  .btn-main{background:var(--accent);color:#10260f;box-shadow:0 8px 22px -8px #7cb342aa}
+  .btn-main:hover{filter:brightness(1.06)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  @media(max-width:860px){nav ul{display:none}}
+  .hdr-short{display:none}
+  @media(max-width:480px){header .btn{padding:10px 14px;font-size:.88rem}.logo{font-size:1.02rem}.hdr-num{display:none}.hdr-short{display:inline}}
+  .hero{background:radial-gradient(900px 480px at 90% -10%,#4f8a26 0%,transparent 60%),linear-gradient(160deg,#16351f,#245130);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:84px;padding-bottom:110px}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .pill i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+  h1{font-size:clamp(2.3rem,5.2vw,4rem);line-height:1.06;margin:18px 0;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:1.13rem;color:rgba(255,255,255,.8);max-width:34rem;margin:0 0 30px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-card{background:#fff;color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+  .hero-card h3{margin:0 0 4px;font-size:1.2rem;color:var(--dark)}
+  .hero-card .sub{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+  .promise{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .promise svg{flex:none;margin-top:2px}.promise b{display:block}.promise span{color:var(--muted);font-size:.9rem}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:70px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:56px}}
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-10px;padding-bottom:20px}
+  .trust div{background:var(--soft);border-radius:var(--r);padding:18px;font-weight:700;color:var(--dark);font-size:.95rem}
+  @media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+  section{padding:84px 0}
+  .eyebrow{color:var(--accent2);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+  h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;margin:10px 0 14px;color:var(--dark);letter-spacing:-.015em}
+  .intro{color:var(--muted);max-width:40rem;font-size:1.08rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .card{border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:.2s;background:#fff}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(0,0,0,.3);border-color:transparent}
+  .ico{width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center;margin-bottom:16px}
+  .card h3{margin:0 0 8px;color:var(--dark)}.card p{margin:0;color:var(--muted);font-size:.96rem}
+  .card.feature{background:var(--dark);color:#fff}.card.feature h3{color:#fff}.card.feature p{color:rgba(255,255,255,.78)}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .why{background:var(--soft)}
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .big-quote{background:#fff;border-radius:24px;padding:40px;box-shadow:0 20px 50px -25px rgba(0,0,0,.3)}
+  .big-quote .q{font-size:5rem;line-height:.6;color:var(--accent);font-family:Georgia,serif}
+  .big-quote p{font-size:1.5rem;font-weight:700;color:var(--dark);margin:10px 0 0;line-height:1.3}
+  .list{list-style:none;padding:0;margin:24px 0 0}
+  .list li{display:flex;gap:12px;padding:10px 0;font-weight:600}.list svg{flex:none}
+  @media(max-width:860px){.why .wrap{grid-template-columns:1fr}}
+  .hours{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+  .hours table{width:100%;border-collapse:collapse}
+  .hours td{padding:11px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+  .hbox{border:1px solid var(--line);border-radius:var(--r);padding:26px}
+  .hbox h3{margin:0 0 8px;color:var(--dark)}
+  @media(max-width:860px){.hours{grid-template-columns:1fr}}
+  .contact{background:linear-gradient(160deg,#16351f,#245130);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .contact h2{color:#fff}
+  .info{margin-top:24px;display:grid;gap:14px}
+  .info>div{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:14px;padding:16px;overflow-wrap:anywhere}
+  .info svg{flex:none}.info span{color:rgba(255,255,255,.75);font-size:.95rem}
+  form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;display:grid;gap:14px}
+  label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .sent{display:none;background:#e9f9ef;color:#146c3b;padding:12px 14px;border-radius:12px;font-weight:600}
+  @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}form{padding:22px}}
+  footer{background:#0d2013;color:rgba(255,255,255,.6);padding:34px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar a{width:100%;justify-content:center}
+  @media(max-width:860px){.callbar{display:block}body{padding-bottom:72px}}
+
+</style>
+</head>
+<body>
+
+<div class="concept">
+  <b>Website concept</b> made for JP Landscape LLC by <b>R<span>.</span>W Web Studio</b>. This is a preview, not the official JP Landscape LLC website.
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#16351f"/><path d="M20 31V17" stroke="#c7e3a8" stroke-width="2.4" stroke-linecap="round"/><path d="M20 20c-6 0-9-4-9-9 6 0 9 4 9 9Z" fill="#7cb342"/><path d="M20 24c5 0 8-3.4 8-8-5 0-8 3.4-8 8Z" fill="#a5d36b"/><path d="M9 31h22" stroke="#7cb342" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>JP Landscape LLC<small>Richmond, Kentucky</small></span>
+    </a>
+    <nav><ul><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#area">Service area</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <a class="btn btn-main" href="tel:+18599405798"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><span class="hdr-num">859-940-5798</span><span class="hdr-short">Call</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i> Veteran owned &amp; operated in Richmond, KY</span>
+      <h1>Beautify your <em>outdoor living</em> spaces.</h1>
+      <p class="lead">JP Landscape helps residents and businesses across central Kentucky with landscape design, plantings, hardscapes, irrigation and ongoing maintenance.</p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="tel:+18599405798">Call 859-940-5798</a>
+        <a class="btn btn-ghost" href="#contact">Request an estimate</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Local. Veteran owned.</h3>
+      <p class="sub">A Richmond company that hires those who served.</p>
+      <div class="promise"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><div><b>Veteran owned &amp; operated</b><span>Based in Richmond, Kentucky.</span></div></div><div class="promise"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><div><b>We employ U.S. veterans</b><span>Proud to grow with those who served.</span></div></div><div class="promise"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><div><b>Homes &amp; businesses</b><span>Residential and commercial properties.</span></div></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 30 480 30 720 0s480-30 720 0v30H0Z" fill="#fff"/></svg>
+</section>
+
+<div class="wrap trust"><div>🇺🇸 Veteran owned</div><div>🌿 Design to maintenance</div><div>🪨 Hardscapes &amp; walls</div><div>📍 Central Kentucky</div></div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Landscaping from design to upkeep</h2>
+    <p class="intro">Everything it takes to plan, build and maintain a yard you are proud of.</p>
+    <div class="grid">
+<div class="card feature"><div class="ico" style="background:rgba(255,255,255,.14)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 20h16M6 20V10l6-6 6 6v10"/><path d="M10 20v-5h4v5"/></svg></div><h3>Landscape Design</h3><p>Plans built around your property, your style and how you use your outdoor space.</p></div>
+<div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><path d="M12 21v-8"/><path d="M12 13c-4 0-6-2.7-6-6 4 0 6 2.7 6 6Z"/><path d="M12 15c3.4 0 5.4-2.3 5.4-5.4-3.4 0-5.4 2.3-5.4 5.4Z"/></svg></div><h3>Plant Installation</h3><p>Trees, shrubs and flowers chosen and planted to thrive in central Kentucky.</p></div>
+<div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><path d="M12 3c-3 4.3-6 7.5-6 11.1A6 6 0 0 0 12 20a6 6 0 0 0 6-5.9C18 10.5 15 7.3 12 3Z"/></svg></div><h3>Irrigation</h3><p>Irrigation that keeps lawns and beds watered without the guesswork.</p></div>
+<div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><rect x="3" y="14" width="8" height="6" rx="1"/><rect x="13" y="14" width="8" height="6" rx="1"/><rect x="8" y="8" width="8" height="6" rx="1"/></svg></div><h3>Hardscapes &amp; Retaining Walls</h3><p>Patios, walkways and retaining walls that add structure and hold the ground in place.</p></div>
+<div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><path d="M3 18c3-4 6-4 9 0s6 4 9 0"/><circle cx="8" cy="10" r="1.6"/><circle cx="14" cy="8" r="1.6"/><circle cx="17" cy="12" r="1.6"/></svg></div><h3>Mulch, Rock &amp; Containers</h3><p>Fresh mulch, decorative rock and garden containers for clean, finished beds.</p></div>
+<div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><path d="M3 20h18"/><path d="M6 20v-3m4 3v-5m4 5v-4m4 4v-6"/></svg></div><h3>Lawn &amp; Landscape Maintenance</h3><p>Regular upkeep so your lawn and landscape keep looking their best all season.</p></div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="why" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">About us</div>
+      <h2>Veteran owned, Richmond grown</h2>
+      <p class="intro">JP Landscape LLC is a local, veteran owned and operated landscaping company in Richmond, Kentucky, helping residents and businesses in central Kentucky beautify their outdoor living spaces.</p>
+      <ul class="list"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Local veteran owned &amp; operated</li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>We employ U.S. veterans</li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Residential and commercial customers</li></ul>
+    </div>
+    <div class="big-quote">
+      <div class="q">“</div>
+      <p>Helping central Kentucky beautify its outdoor living spaces.</p>
+      <div style="margin-top:18px;color:var(--muted);font-weight:600">JP Landscape LLC</div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="eyebrow">Service area</div>
+    <h2>Proudly serving central Kentucky</h2>
+    <p class="intro">Based in Richmond and working throughout the region.</p>
+    <div class="trust" style="margin-top:30px;padding:0">
+      <div>📍 Richmond</div><div>📍 Lexington</div><div>📍 Madison County</div><div>📍 Surrounding counties</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:var(--accent)">Get in touch</div>
+      <h2>Ready for a yard you love?</h2>
+      <p style="color:rgba(255,255,255,.78);font-size:1.08rem">Call us, or send a quick request and we'll get back to you with next steps.</p>
+      <div class="info"><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><div><b>859-940-5798</b><br><span>Tap to call</span></div></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>jplandscapeky@gmail.com</b></div></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7cb342" stroke-width="2"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg><div><b>Richmond, Lexington &amp; surrounding counties</b><br><span>Central Kentucky</span></div></div></div>
+    </div>
+    <form id="req" onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';this.querySelector('button').disabled=true;">
+      <h3 style="margin:0;color:var(--dark);font-size:1.4rem">Request an estimate</h3>
+      <div class="row2">
+        <label>Name<input required placeholder="Your name"></label>
+        <label>Phone<input required type="tel" placeholder="(859) 555-0123"></label>
+      </div>
+      <label>What are you interested in?<select><option>Landscape design</option><option>Plant installation</option><option>Irrigation</option><option>Hardscape / retaining wall</option><option>Mulch, rock &amp; containers</option><option>Lawn &amp; landscape maintenance</option><option>Something else</option></select></label>
+      <label>Tell us a little more<textarea rows="4" placeholder="e.g. New beds and a small retaining wall along the driveway"></textarea></label>
+      <button class="btn btn-main" style="justify-content:center">Send request</button>
+      <div class="sent" id="sent">Thanks! In the live site, this request goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© JP Landscape LLC · Richmond, Kentucky</span>
+    <span>Concept design by R.W Web Studio</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-main" href="tel:+18599405798">📞 Call JP Landscape: 859-940-5798</a></div>
+</body>
+</html>
